@@ -1,0 +1,50 @@
+name: C++ Project CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  build-and-test:
+    name: Build and run CTest
+    runs-on: windows-2022
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare CMake project from lab3.zip
+        shell: pwsh
+        run: |
+          $archive = Join-Path $env:GITHUB_WORKSPACE 'lab3.zip'
+          if (!(Test-Path -LiteralPath $archive)) {
+            throw 'lab3.zip was not found in the repository root.'
+          }
+
+          $sourceRoot = Join-Path $env:RUNNER_TEMP 'lab3-source'
+          if (Test-Path -LiteralPath $sourceRoot) {
+            Remove-Item -LiteralPath $sourceRoot -Recurse -Force
+          }
+          New-Item -ItemType Directory -Path $sourceRoot | Out-Null
+          Expand-Archive -LiteralPath $archive -DestinationPath $sourceRoot -Force
+
+          $cmakeFile = Get-ChildItem -LiteralPath $sourceRoot -Filter 'CMakeLists.txt' -Recurse -File | Select-Object -First 1
+          if ($null -eq $cmakeFile) {
+            throw 'No CMakeLists.txt was found inside lab3.zip.'
+          }
+          "PROJECT_SOURCE=$($cmakeFile.Directory.FullName)" >> $env:GITHUB_ENV
+
+      - name: Configure CMake
+        shell: pwsh
+        run: >-
+          cmake -S "$env:PROJECT_SOURCE" -B build
+          -G "Visual Studio 17 2022" -A x64 -DBUILD_TESTING=ON
+
+      - name: Build Release configuration
+        run: cmake --build build --config Release --parallel 4
+
+      - name: Run all tests
+        run: ctest --test-dir build -C Release --output-on-failure
