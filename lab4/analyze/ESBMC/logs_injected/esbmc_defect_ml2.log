@@ -1,0 +1,400 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+At D:\personnal desktop\lab3_code\analysis\formal_verification\run_formal_verification.ps1:42 char:5
++     & $esbmc $source @common 2>&1 | Out-File -Encoding utf8 $log
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\
+2022\Community\VC\Tools\MSVC\14.41.34120\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol stdin declared at file C:/esbmc-vfs/libc/headers\stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file C:/esbmc-vfs/libc/headers\stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file C:/esbmc-vfs/libc/headers\stdio.h line 31 column 1
+WARNING: no definition for external symbol errno declared at file C:/esbmc-vfs/libc/library/stdlib.c line 21 column 1
+Generating GOTO Program
+GOTO program creation time: 0.317s
+GOTO program processing time: 0.010s
+Starting Bounded Model Checking
+Unwinding loop 58 iteration 1   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 2   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 3   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 4   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 5   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 6   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 7   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 8   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 9   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 10   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sn
+apshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 11   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sn
+apshot_leak.cpp line 36 column 5 function At
+Not unwinding loop 58 iteration 12   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml
+2_snapshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 1   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 2   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 3   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 4   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 5   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 6   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 7   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 8   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 9   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sna
+pshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 10   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sn
+apshot_leak.cpp line 36 column 5 function At
+Unwinding loop 58 iteration 11   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_sn
+apshot_leak.cpp line 36 column 5 function At
+Not unwinding loop 58 iteration 12   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml
+2_snapshot_leak.cpp line 36 column 5 function At
+Symex completed in: 0.054s (1650 assignments)
+Caching time: 0.002s (removed 68 assertions)
+Slicing time: 0.005s (removed 912 assignments)
+Generated 812 VCC(s), 285 remaining after simplification (674 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.081s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:/esbmc-vfs/cpp\vector line 326 column 5 function vector thread 0
+----------------------------------------------------
+  this->buf = { .snapshots_=( struct std::pair<std::pair<long long, long long>, campus::infra::DataStore *> *)(&dynamic
+_1_array[0]) }
+
+State 4 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 36 c
+olumn 22 function At thread 0
+----------------------------------------------------
+  __begin2 = &dynamic_1_array[0]
+
+State 5 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 36 c
+olumn 22 function At thread 0
+----------------------------------------------------
+  __end2 = &dynamic_1_array[0]
+
+State 14 file C:/esbmc-vfs/cpp\utility line 156 column 3 function pair thread 0
+----------------------------------------------------
+  this->second = (signed char)((unsigned long long int)0)
+
+State 15 file C:/esbmc-vfs/cpp\utility line 156 column 3 function pair thread 0
+----------------------------------------------------
+  this->second = (signed char)((unsigned long long int)0)
+
+State 16 file C:/esbmc-vfs/cpp\utility line 156 column 3 function pair thread 0
+----------------------------------------------------
+  this->second = (signed char)((unsigned long long int)0)
+
+State 17 file C:/esbmc-vfs/cpp\utility line 156 column 3 function pair thread 0
+----------------------------------------------------
+  this->second = (signed char)((unsigned long long int)0)
+
+State 18 file C:/esbmc-vfs/cpp\utility line 156 column 3 function pair thread 0
+----------------------------------------------------
+  this->second = (signed char)((unsigned long long int)0)
+
+State 19 file C:/esbmc-vfs/cpp\utility line 156 column 3 function pair thread 0
+----------------------------------------------------
+  this->second = (signed char)((unsigned long long int)0)
+
+State 20 file C:/esbmc-vfs/cpp\utility line 156 column 3 function pair thread 0
+----------------------------------------------------
+  this->second = (signed char)((unsigned long long int)0)
+
+State 21 file C:/esbmc-vfs/cpp\utility line 156 column 3 function pair thread 0
+----------------------------------------------------
+  this->second = (signed char)((unsigned long long int)0)
+
+State 26 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 54 
+column 3 function Refresh thread 0
+----------------------------------------------------
+  *return_value$_At$3 = (signed char)((unsigned long long int)(( class campus::infra::DataStore *)(&dynamic_2_value)))
+
+State 27 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 54 
+column 3 function Refresh thread 0
+----------------------------------------------------
+  *return_value$_At$3 = (signed char)((unsigned long long int)(( class campus::infra::DataStore *)(&dynamic_2_value)))
+
+State 28 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 54 
+column 3 function Refresh thread 0
+----------------------------------------------------
+  *return_value$_At$3 = (signed char)((unsigned long long int)(( class campus::infra::DataStore *)(&dynamic_2_value)))
+
+State 29 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 54 
+column 3 function Refresh thread 0
+----------------------------------------------------
+  *return_value$_At$3 = (signed char)((unsigned long long int)(( class campus::infra::DataStore *)(&dynamic_2_value)))
+
+State 30 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 54 
+column 3 function Refresh thread 0
+----------------------------------------------------
+  *return_value$_At$3 = (signed char)((unsigned long long int)(( class campus::infra::DataStore *)(&dynamic_2_value)))
+
+State 31 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 54 
+column 3 function Refresh thread 0
+----------------------------------------------------
+  *return_value$_At$3 = (signed char)((unsigned long long int)(( class campus::infra::DataStore *)(&dynamic_2_value)))
+
+State 32 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 54 
+column 3 function Refresh thread 0
+----------------------------------------------------
+  *return_value$_At$3 = (signed char)((unsigned long long int)(( class campus::infra::DataStore *)(&dynamic_2_value)))
+
+State 33 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 54 
+column 3 function Refresh thread 0
+----------------------------------------------------
+  *return_value$_At$3 = (signed char)((unsigned long long int)(( class campus::infra::DataStore *)(&dynamic_2_value)))
+
+State 35 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 36 
+column 22 function At thread 0
+----------------------------------------------------
+  __begin2 = &dynamic_1_array[0]
+
+State 37 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 36 
+column 22 function At thread 0
+----------------------------------------------------
+  __end2 = &dynamic_1_array[24]
+
+State 38 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 36 
+column 10 function At thread 0
+----------------------------------------------------
+  entry = &dynamic_1_array[0]
+
+State 59 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 73 
+column 1 function main thread 0
+----------------------------------------------------
+Violated property:
+  file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp line 73 column 
+1 function main
+  dereference failure: forgotten memory: dynamic_1_array
+  CWE: CWE-401
+
+
+** Results:
+C:/esbmc-vfs/cpp\__stdexcept_base, function __refcnted_cstr
+  PASSED       [__refcnted_cstr.object-out-of-bounds.1]      line  38  dereference failure: Access to object out of bou
+nds
+  PASSED       [__refcnted_cstr.assertion.1]                 line  38  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\__stdexcept_base, function length_error
+  PASSED       [length_error.object-out-of-bounds.1]         line 210  dereference failure: Access to object out of bou
+nds
+  PASSED       [length_error.assertion.1]                    line 210  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\__stdexcept_base, function logic_error
+  PASSED       [logic_error.object-out-of-bounds.1]          line 157  dereference failure: Access to object out of bou
+nds
+  PASSED       [logic_error.assertion.1]                     line 157  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\exception, function exception
+  PASSED       [exception.object-out-of-bounds.1]            line  27  dereference failure: Access to object out of bou
+nds
+  PASSED       [exception.assertion.1]                       line  27  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\ios, function ios
+  PASSED       [ios.object-out-of-bounds.1]                  line 175  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios.assertion.1]                             line 175  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios.object-out-of-bounds.2]                  line 176  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios.assertion.2]                             line 176  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\ios, function ios_base
+  PASSED       [ios_base.object-out-of-bounds.1]             line 218  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.1]                        line 218  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios_base.object-out-of-bounds.2]             line 219  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.2]                        line 219  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios_base.object-out-of-bounds.3]             line 220  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.3]                        line 220  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios_base.object-out-of-bounds.4]             line 222  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.4]                        line 222  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios_base.object-out-of-bounds.5]             line 223  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.5]                        line 223  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\istream, function istream
+  PASSED       [istream.object-out-of-bounds.1]              line  38  dereference failure: Access to object out of bou
+nds
+  PASSED       [istream.assertion.1]                         line  38  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [istream.object-out-of-bounds.2]              line  40  dereference failure: Access to object out of bou
+nds
+  PASSED       [istream.assertion.2]                         line  40  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\ostream, function ostream
+  PASSED       [ostream.object-out-of-bounds.1]              line  33  dereference failure: Access to object out of bou
+nds
+  PASSED       [ostream.assertion.1]                         line  33  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\utility, function operator==
+  PASSED       [operator==.object-out-of-bounds.1]           line 198  dereference failure: Access to object out of bou
+nds
+  PASSED       [operator==.assertion.1]                      line 198  dereference failure: Incorrect alignment when ac
+cessing data object
+  NOT CHECKED  [operator==.null-pointer-dereference.1]       line 198  dereference failure: NULL pointer
+  NOT CHECKED  [operator==.heap-array-bounds-violated.1]     line 198  dereference failure: array bounds violated: heap
+ object
+  NOT CHECKED  [operator==.invalidated-dynamic-object.1]     line 198  dereference failure: invalidated dynamic object
+C:/esbmc-vfs/cpp\utility, function pair
+  PASSED       [pair.object-out-of-bounds.1]                 line 156  dereference failure: Access to object out of bou
+nds
+  PASSED       [pair.assertion.1]                            line 156  dereference failure: Incorrect alignment when ac
+cessing data object
+  NOT CHECKED  [pair.null-pointer-dereference.1]             line 156  dereference failure: NULL pointer
+  NOT CHECKED  [pair.heap-array-bounds-violated.1]           line 156  dereference failure: array bounds violated: heap
+ object
+  NOT CHECKED  [pair.invalidated-dynamic-object.1]           line 156  dereference failure: invalidated dynamic object
+  PASSED       [pair.object-out-of-bounds.2]                 line 162  dereference failure: Access to object out of bou
+nds
+  PASSED       [pair.assertion.2]                            line 162  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function back
+  PASSED       [back.object-out-of-bounds.1]                 line 776  dereference failure: Access to object out of bou
+nds
+  PASSED       [back.assertion.1]                            line 776  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function begin
+  PASSED       [begin.object-out-of-bounds.1]                line 537  dereference failure: Access to object out of bou
+nds
+  PASSED       [begin.assertion.1]                           line 537  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function end
+  PASSED       [end.assertion.1]                             line 547  assertion _size >= 0
+  PASSED       [end.object-out-of-bounds.1]                  line 547  dereference failure: Access to object out of bou
+nds
+  PASSED       [end.assertion.2]                             line 547  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [end.object-out-of-bounds.2]                  line 548  dereference failure: Access to object out of bou
+nds
+  PASSED       [end.assertion.3]                             line 548  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function push_back
+  PASSED       [push_back.assertion.1]                       line 798  assertion 0 <= _size
+  PASSED       [push_back.object-out-of-bounds.1]            line 798  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.2]                       line 798  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.assertion.3]                       line 799  assertion _size < VECTOR_CAPACITY
+  PASSED       [push_back.object-out-of-bounds.2]            line 799  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.4]                       line 799  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.object-out-of-bounds.3]            line 801  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.5]                       line 801  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.object-out-of-bounds.4]            line 804  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.6]                       line 804  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.object-out-of-bounds.5]            line 812  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.7]                       line 812  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.object-out-of-bounds.6]            line 813  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.8]                       line 813  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function reserve
+  PASSED       [reserve.object-out-of-bounds.1]              line 708  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.1]                         line 708  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [reserve.object-out-of-bounds.2]              line 718  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.2]                         line 718  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [reserve.object-out-of-bounds.3]              line 718  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.3]                         line 718  dereference failure: Incorrect alignment when ac
+cessing data object
+  NOT CHECKED  [reserve.invalidated-dynamic-object.1]        line 718  dereference failure: invalidated dynamic object
+  NOT CHECKED  [reserve.invalidated-dynamic-object-freed.1]  line 718  dereference failure: invalidated dynamic object 
+freed
+  PASSED       [reserve.object-out-of-bounds.4]              line 719  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.4]                         line 719  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [reserve.object-out-of-bounds.5]              line 720  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.5]                         line 720  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function vector
+  PASSED       [vector.object-out-of-bounds.1]               line 325  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.1]                          line 325  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [vector.object-out-of-bounds.2]               line 326  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.2]                          line 326  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [vector.object-out-of-bounds.3]               line 327  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.3]                          line 327  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [vector.object-out-of-bounds.4]               line 328  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.4]                          line 328  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [vector.object-out-of-bounds.5]               line 329  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.5]                          line 329  dereference failure: Incorrect alignment when ac
+cessing data object
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp, function Refresh
+  PASSED       [Refresh.heap-object-out-of-bounds.1]         line  52  dereference failure: Access to object out of bou
+nds: heap object
+  NOT CHECKED  [Refresh.invalidated-dynamic-object.1]        line  52  dereference failure: invalidated dynamic object
+  NOT CHECKED  [Refresh.null-pointer-dereference.1]          line  54  dereference failure: NULL pointer
+  NOT CHECKED  [Refresh.heap-array-bounds-violated.1]        line  54  dereference failure: array bounds violated: heap
+ object
+  NOT CHECKED  [Refresh.invalidated-dynamic-object.2]        line  54  dereference failure: invalidated dynamic object
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_ml2_snapshot_leak.cpp, function main
+  FAILED       [main.memory-leak.1]                          line  73  dereference failure: forgotten memory: dynamic_1
+_array
+  FAILED       [main.memory-leak.2]                          line  73  dereference failure: forgotten memory: dynamic_2
+_value
+  FAILED       [main.memory-leak.3]                          line  73  dereference failure: forgotten memory: dynamic_3
+_value
+  NOT CHECKED  [main.memory-leak.4]                          line  73  dereference failure: forgotten memory: dynamic_4
+_array
+  NOT CHECKED  [main.memory-leak.5]                          line  73  dereference failure: forgotten memory: realloc_5
+_array
+  NOT CHECKED  [main.assertion.1]                            line  73  uncaught exception
+  NOT CHECKED  [main.assertion.2]                            line  73  uncaught exception
+  NOT CHECKED  [main.assertion.3]                            line  73  uncaught exception: class std::length_error
+  NOT CHECKED  [main.assertion.4]                            line  73  uncaught exception: class std::length_error
+
+** 3 of 99 properties failed, 78 passed, 18 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.8.0 64-bit x86_64 windows

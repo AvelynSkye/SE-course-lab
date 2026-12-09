@@ -1,0 +1,382 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+所在位置 行:15 字符: 1150
++ ... s_run.log'; & 'C:\Users\zzzzz\.local\share\esbmc-8.8\release\bin\esbm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\
+2022\Community\VC\Tools\MSVC\14.41.34120\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol stdin declared at file C:/esbmc-vfs/libc/headers\stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file C:/esbmc-vfs/libc/headers\stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file C:/esbmc-vfs/libc/headers\stdio.h line 31 column 1
+WARNING: no definition for external symbol errno declared at file C:/esbmc-vfs/libc/library/stdlib.c line 21 column 1
+Generating GOTO Program
+GOTO program creation time: 0.354s
+GOTO program processing time: 0.015s
+Starting Bounded Model Checking
+Unwinding loop 21 iteration 1   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 118 co
+lumn 5 function main
+Unwinding loop 21 iteration 2   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 118 co
+lumn 5 function main
+Unwinding loop 21 iteration 3   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 118 co
+lumn 5 function main
+Unwinding loop 21 iteration 4   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 118 co
+lumn 5 function main
+Unwinding loop 77 iteration 1   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 46 col
+umn 3 function NextWaitlistSequence
+Unwinding loop 77 iteration 2   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 46 col
+umn 3 function NextWaitlistSequence
+Unwinding loop 77 iteration 3   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 46 col
+umn 3 function NextWaitlistSequence
+Unwinding loop 77 iteration 4   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 46 col
+umn 3 function NextWaitlistSequence
+Unwinding loop 22 iteration 1   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 129 co
+lumn 5 function main
+Unwinding loop 22 iteration 2   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 129 co
+lumn 5 function main
+Unwinding loop 22 iteration 3   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 129 co
+lumn 5 function main
+Unwinding loop 22 iteration 4   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp line 129 co
+lumn 5 function main
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 76 iteration 2   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 67 iteration 1   file C:/esbmc-vfs/cpp\string line 1257 column 3 function __esbmc_string_order
+Unwinding loop 67 iteration 2   file C:/esbmc-vfs/cpp\string line 1257 column 3 function __esbmc_string_order
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 76 iteration 2   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 76 iteration 3   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 1   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 2   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 3   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 4   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 5   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 6   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 7   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 8   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 60 iteration 9   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 funct
+ion ValidVenue
+Unwinding loop 61 iteration 1   file C:/esbmc-vfs/cpp\string line 3251 column 3 function __esbmc_integer_to_string
+Unwinding loop 76 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 76 iteration 2   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 30 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 74 iteration 1   file C:/esbmc-vfs/cpp\string line 3134 column 3 function operator+
+Unwinding loop 75 iteration 1   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 75 iteration 2   file C:/esbmc-vfs/cpp\string line 3138 column 3 function operator+
+Unwinding loop 67 iteration 1   file C:/esbmc-vfs/cpp\string line 1257 column 3 function __esbmc_string_order
+Not unwinding loop 60 iteration 10   file C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\domain/venue.h line 10 column 3 
+function ValidVenue
+Symex completed in: 0.142s (1298 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.002s (removed 1146 assignments)
+Generated 5363 VCC(s), 19 remaining after simplification (156 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.119s
+BMC program time: 0.267s
+
+** Results:
+  PASSED       [global.pointer-arithmetic-out-of-bounds.1]          line    0  pointer arithmetic out of bounds: array 
+`buffer' lower bound
+  PASSED       [global.pointer-arithmetic-out-of-bounds.2]          line    0  pointer arithmetic out of bounds: array 
+`buffer' upper bound
+C:/esbmc-vfs/cpp\ios, function ios
+  PASSED       [ios.object-out-of-bounds.1]                         line  175  dereference failure: Access to object ou
+t of bounds
+  PASSED       [ios.assertion.1]                                    line  175  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [ios.object-out-of-bounds.2]                         line  176  dereference failure: Access to object ou
+t of bounds
+  PASSED       [ios.assertion.2]                                    line  176  dereference failure: Incorrect alignment
+ when accessing data object
+C:/esbmc-vfs/cpp\ios, function ios_base
+  PASSED       [ios_base.object-out-of-bounds.1]                    line  218  dereference failure: Access to object ou
+t of bounds
+  PASSED       [ios_base.assertion.1]                               line  218  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [ios_base.object-out-of-bounds.2]                    line  219  dereference failure: Access to object ou
+t of bounds
+  PASSED       [ios_base.assertion.2]                               line  219  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [ios_base.object-out-of-bounds.3]                    line  220  dereference failure: Access to object ou
+t of bounds
+  PASSED       [ios_base.assertion.3]                               line  220  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [ios_base.object-out-of-bounds.4]                    line  222  dereference failure: Access to object ou
+t of bounds
+  PASSED       [ios_base.assertion.4]                               line  222  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [ios_base.object-out-of-bounds.5]                    line  223  dereference failure: Access to object ou
+t of bounds
+  PASSED       [ios_base.assertion.5]                               line  223  dereference failure: Incorrect alignment
+ when accessing data object
+C:/esbmc-vfs/cpp\istream, function istream
+  PASSED       [istream.object-out-of-bounds.1]                     line   38  dereference failure: Access to object ou
+t of bounds
+  PASSED       [istream.assertion.1]                                line   38  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [istream.object-out-of-bounds.2]                     line   40  dereference failure: Access to object ou
+t of bounds
+  PASSED       [istream.assertion.2]                                line   40  dereference failure: Incorrect alignment
+ when accessing data object
+C:/esbmc-vfs/cpp\ostream, function ostream
+  PASSED       [ostream.object-out-of-bounds.1]                     line   33  dereference failure: Access to object ou
+t of bounds
+  PASSED       [ostream.assertion.1]                                line   33  dereference failure: Incorrect alignment
+ when accessing data object
+C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp, function NextWaitlistSequence
+  PASSED       [NextWaitlistSequence.assertion.1]                   line   47  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [NextWaitlistSequence.array-bounds-violated.1]       line   47  dereference failure: array bounds violat
+ed
+  PASSED       [NextWaitlistSequence.assertion.2]                   line   49  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [NextWaitlistSequence.array-bounds-violated.2]       line   49  dereference failure: array bounds violat
+ed
+C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_rules.cpp, function main
+  PASSED       [main.assertion.1]                                   line   68  assertion Overlaps(b1, e1, b2, e2) == Ov
+erlaps(b2, e2, b1, e1)
+  PASSED       [main.assertion.2]                                   line   69  assertion Overlaps(b1, e1, b1, e1) == (b
+1 < e1)
+  PASSED       [main.assertion.3]                                   line   71  assertion !Overlaps(b1, e1, b2, e2)
+  PASSED       [main.assertion.4]                                   line   80  assertion InCheckinWindow(start, end, st
+art - 1800)
+  PASSED       [main.assertion.5]                                   line   81  assertion !InCheckinWindow(start, end, s
+tart - 1801)
+  PASSED       [main.assertion.6]                                   line   82  assertion InCheckinWindow(start, end, en
+d)
+  PASSED       [main.assertion.7]                                   line   83  assertion !InCheckinWindow(start, end, e
+nd + 1)
+  PASSED       [main.assertion.8]                                   line   86  assertion InCheckinWindow(start, end, ts
+) == (ts >= start - 1800 && ts <= end)
+  PASSED       [main.assertion.9]                                   line  101  assertion r >= 0
+  PASSED       [main.assertion.10]                                  line  102  assertion r <= (catRem < 0 ? 0 : catRem)
+  PASSED       [main.assertion.11]                                  line  103  assertion r <= (ssnRem < 0 ? 0 : ssnRem)
+  PASSED       [main.assertion.12]                                  line  105  assertion catRem > 0 && ssnRem > 0
+  PASSED       [main.assertion.13]                                  line  106  assertion cu + r <= cc
+  PASSED       [main.assertion.14]                                  line  107  assertion su + r <= sc
+  PASSED       [main.assertion.15]                                  line  109  assertion RemainingSeats(0, 0, 0, 0) == 
+0
+  PASSED       [main.assertion.16]                                  line  110  assertion RemainingSeats(5, 5, 10, 0) ==
+ 0
+  PASSED       [main.array-bounds-violated.1]                       line  119  array bounds violated: array `seqs' lowe
+r bound
+  PASSED       [main.array-bounds-violated.2]                       line  119  array bounds violated: array `seqs' uppe
+r bound
+  PASSED       [main.array-bounds-violated.3]                       line  120  array bounds violated: array `sessions' 
+lower bound
+  PASSED       [main.array-bounds-violated.4]                       line  120  array bounds violated: array `sessions' 
+upper bound
+  PASSED       [main.array-bounds-violated.5]                       line  121  array bounds violated: array `categories
+' lower bound
+  PASSED       [main.array-bounds-violated.6]                       line  121  array bounds violated: array `categories
+' upper bound
+  PASSED       [main.array-bounds-violated.7]                       line  122  array bounds violated: array `seqs' lowe
+r bound [(signed long long int)i >= 0]
+  PASSED       [main.array-bounds-violated.8]                       line  122  array bounds violated: array `seqs' lowe
+r bound [seqs[(signed long long int)i] >= 0 => (signed long long int)i >= 0]
+  PASSED       [main.array-bounds-violated.9]                       line  122  array bounds violated: array `seqs' uppe
+r bound [(signed long long int)i < 4]
+  PASSED       [main.array-bounds-violated.10]                      line  122  array bounds violated: array `seqs' uppe
+r bound [seqs[(signed long long int)i] >= 0 => (signed long long int)i < 4]
+  PASSED       [main.array-bounds-violated.11]                      line  123  array bounds violated: array `sessions' 
+lower bound [(signed long long int)i >= 0]
+  PASSED       [main.array-bounds-violated.12]                      line  123  array bounds violated: array `sessions' 
+lower bound [sessions[(signed long long int)i] >= 0 => (signed long long int)i >= 0]
+  PASSED       [main.array-bounds-violated.13]                      line  123  array bounds violated: array `sessions' 
+upper bound [(signed long long int)i < 4]
+  PASSED       [main.array-bounds-violated.14]                      line  123  array bounds violated: array `sessions' 
+upper bound [sessions[(signed long long int)i] >= 0 => (signed long long int)i < 4]
+  PASSED       [main.array-bounds-violated.15]                      line  124  array bounds violated: array `categories
+' lower bound [(signed long long int)i >= 0]
+  PASSED       [main.array-bounds-violated.16]                      line  124  array bounds violated: array `categories
+' lower bound [categories[(signed long long int)i] >= 0 => (signed long long int)i >= 0]
+  PASSED       [main.array-bounds-violated.17]                      line  124  array bounds violated: array `categories
+' upper bound [(signed long long int)i < 4]
+  PASSED       [main.array-bounds-violated.18]                      line  124  array bounds violated: array `categories
+' upper bound [categories[(signed long long int)i] >= 0 => (signed long long int)i < 4]
+  PASSED       [main.assertion.17]                                  line  128  assertion next >= 1
+  PASSED       [main.array-bounds-violated.19]                      line  130  array bounds violated: array `categories
+' lower bound
+  PASSED       [main.array-bounds-violated.20]                      line  130  array bounds violated: array `categories
+' upper bound
+  PASSED       [main.array-bounds-violated.21]                      line  130  array bounds violated: array `sessions' 
+lower bound
+  PASSED       [main.array-bounds-violated.22]                      line  130  array bounds violated: array `sessions' 
+upper bound
+  PASSED       [main.array-bounds-violated.23]                      line  131  array bounds violated: array `seqs' lowe
+r bound
+  PASSED       [main.array-bounds-violated.24]                      line  131  array bounds violated: array `seqs' uppe
+r bound
+  PASSED       [main.assertion.18]                                  line  131  assertion next > seqs[i]
+  PASSED       [main.assertion.19]                                  line  137  assertion campus::domain::OccupiesSeat(R
+egistrationStatus::kRegistered)
+  PASSED       [main.assertion.20]                                  line  138  assertion campus::domain::OccupiesSeat(R
+egistrationStatus::kCheckedIn)
+  PASSED       [main.assertion.21]                                  line  139  assertion !campus::domain::OccupiesSeat(
+RegistrationStatus::kWaitlisted)
+  PASSED       [main.assertion.22]                                  line  140  assertion !campus::domain::OccupiesSeat(
+RegistrationStatus::kCancelled)
+  PASSED       [main.assertion.23]                                  line  141  assertion !campus::domain::OccupiesSeat(
+RegistrationStatus::kAbsent)
+  PASSED       [main.assertion.24]                                  line  142  assertion !campus::domain::OccupiesSeat(
+RegistrationStatus::kExpired)
+  PASSED       [main.assertion.25]                                  line  145  assertion campus::domain::ValidVenue("A1
+")
+C:/esbmc-vfs/cpp\string, function __esbmc_integer_to_string
+  PASSED       [__esbmc_integer_to_string.array-bounds-violated.1]  line 3250  array bounds violated: array `buffer' lo
+wer bound
+  PASSED       [__esbmc_integer_to_string.array-bounds-violated.2]  line 3250  array bounds violated: array `buffer' up
+per bound
+  PASSED       [__esbmc_integer_to_string.array-bounds-violated.3]  line 3253  array bounds violated: array `buffer' lo
+wer bound
+  PASSED       [__esbmc_integer_to_string.array-bounds-violated.4]  line 3253  array bounds violated: array `buffer' up
+per bound
+C:/esbmc-vfs/cpp\string, function __esbmc_string_order
+  PASSED       [__esbmc_string_order.object-out-of-bounds.1]        line 1255  dereference failure: Access to object ou
+t of bounds
+  PASSED       [__esbmc_string_order.assertion.1]                   line 1255  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [__esbmc_string_order.array-bounds-violated.1]       line 1257  array bounds violated: array lower bound
+  PASSED       [__esbmc_string_order.array-bounds-violated.2]       line 1257  array bounds violated: array upper bound
+  PASSED       [__esbmc_string_order.object-out-of-bounds.2]        line 1257  dereference failure: Access to object ou
+t of bounds
+  PASSED       [__esbmc_string_order.assertion.2]                   line 1257  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [__esbmc_string_order.array-bounds-violated.3]       line 1260  array bounds violated: array lower bound
+  PASSED       [__esbmc_string_order.array-bounds-violated.4]       line 1260  array bounds violated: array upper bound
+  PASSED       [__esbmc_string_order.object-out-of-bounds.3]        line 1260  dereference failure: Access to object ou
+t of bounds
+  PASSED       [__esbmc_string_order.assertion.3]                   line 1260  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [__esbmc_string_order.object-out-of-bounds.4]        line 1261  dereference failure: Access to object ou
+t of bounds
+  PASSED       [__esbmc_string_order.assertion.4]                   line 1261  dereference failure: Incorrect alignment
+ when accessing data object
+C:/esbmc-vfs/cpp\string, function basic_string
+  PASSED       [basic_string.object-out-of-bounds.1]                line   29  dereference failure: Access to object ou
+t of bounds
+  PASSED       [basic_string.assertion.1]                           line   29  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [basic_string.object-out-of-bounds.2]                line 1120  dereference failure: Access to object ou
+t of bounds
+  PASSED       [basic_string.assertion.2]                           line 1120  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [basic_string.object-out-of-bounds.3]                line 1122  dereference failure: Access to object ou
+t of bounds
+  PASSED       [basic_string.assertion.3]                           line 1122  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [basic_string.assertion.4]                           line 1129  basic_string<CharT, Traits, Alloc> inval
+id
+  PASSED       [basic_string.assertion.5]                           line 1138  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [basic_string.array-bounds-violated.1]               line 1138  dereference failure: array bounds violat
+ed
+  PASSED       [basic_string.array-bounds-violated.2]               line 1140  array bounds violated: array lower bound
+  PASSED       [basic_string.array-bounds-violated.3]               line 1140  array bounds violated: array upper bound
+  PASSED       [basic_string.object-out-of-bounds.4]                line 1140  dereference failure: Access to object ou
+t of bounds
+  PASSED       [basic_string.assertion.6]                           line 1140  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [basic_string.array-bounds-violated.4]               line 1140  dereference failure: array bounds violat
+ed
+  PASSED       [basic_string.array-bounds-violated.5]               line 1143  array bounds violated: array lower bound
+  PASSED       [basic_string.array-bounds-violated.6]               line 1143  array bounds violated: array upper bound
+  PASSED       [basic_string.object-out-of-bounds.5]                line 1143  dereference failure: Access to object ou
+t of bounds
+  PASSED       [basic_string.assertion.7]                           line 1143  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [basic_string.object-out-of-bounds.6]                line 1144  dereference failure: Access to object ou
+t of bounds
+  PASSED       [basic_string.assertion.8]                           line 1144  dereference failure: Incorrect alignment
+ when accessing data object
+C:/esbmc-vfs/cpp\string, function operator+
+  PASSED       [operator+.array-bounds-violated.1]                  line 3136  array bounds violated: array lower bound
+  PASSED       [operator+.array-bounds-violated.2]                  line 3136  array bounds violated: array upper bound
+  PASSED       [operator+.assertion.1]                              line 3136  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [operator+.array-bounds-violated.3]                  line 3136  dereference failure: array bounds violat
+ed
+  PASSED       [operator+.array-bounds-violated.4]                  line 3140  array bounds violated: array lower bound
+ [(signed long long int)j >= 0]
+  PASSED       [operator+.array-bounds-violated.5]                  line 3140  array bounds violated: array lower bound
+ [(signed long long int)k >= 0]
+  PASSED       [operator+.array-bounds-violated.6]                  line 3140  array bounds violated: array upper bound
+ [(signed long long int)j < 128]
+  PASSED       [operator+.array-bounds-violated.7]                  line 3140  array bounds violated: array upper bound
+ [(signed long long int)k < 128]
+  PASSED       [operator+.array-bounds-violated.8]                  line 3142  array bounds violated: array lower bound
+  PASSED       [operator+.array-bounds-violated.9]                  line 3142  array bounds violated: array upper bound
+C:/esbmc-vfs/cpp\string, function operator==
+  PASSED       [operator==.object-out-of-bounds.1]                  line 3194  dereference failure: Access to object ou
+t of bounds
+  PASSED       [operator==.assertion.1]                             line 3194  dereference failure: Incorrect alignment
+ when accessing data object
+C:/esbmc-vfs/cpp\string, function size
+  PASSED       [size.object-out-of-bounds.1]                        line 1713  dereference failure: Access to object ou
+t of bounds
+  PASSED       [size.assertion.1]                                   line 1713  dereference failure: Incorrect alignment
+ when accessing data object
+C:/esbmc-vfs/libc/library/string.c, function strlen
+  PASSED       [strlen.assertion.1]                                 line   93  dereference failure: Incorrect alignment
+ when accessing data object
+  PASSED       [strlen.array-bounds-violated.1]                     line   93  dereference failure: array bounds violat
+ed
+
+** 0 of 127 properties failed, 127 passed
+WARNING: the unwinding bound cut a loop short while unwinding checks were disabled, so paths past the bound were assume
+d away rather than verified; this result holds only up to that bound
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.8.0 64-bit x86_64 windows

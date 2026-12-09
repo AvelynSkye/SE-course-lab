@@ -1,0 +1,154 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+所在位置 行:15 字符: 1251
++ ... arios.log'; & $esbmc 'd:\personnal desktop\lab3_code\defect_lab\fault ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing d:\personnal desktop\lab3_code\defect_lab\fault_scenarios.cpp
+In file included from d:\personnal desktop\lab3_code\defect_lab\fault_scenarios.cpp:1:
+In file included from d:\personnal desktop\lab3_code\defect_lab/fault_scenarios.h:4:
+In file included from C:/esbmc-vfs/cpp\map:9:
+In file included from C:/esbmc-vfs/cpp\functional:13:
+C:/esbmc-vfs/cpp\cmath:21:12: error: no member named 'fabsf' in the global namespace
+   21 |   return ::fabsf(num);
+      |            ^~~~~
+C:/esbmc-vfs/cpp\cmath:25:12: error: no member named 'fabs' in the global namespace
+   25 |   return ::fabs(num);
+      |            ^~~~
+C:/esbmc-vfs/cpp\cmath:29:12: error: no member named 'fabsl' in the global namespace
+   29 |   return ::fabsl(num);
+      |            ^~~~~
+C:/esbmc-vfs/cpp\cmath:33:9: error: no member named 'fabs' in the global namespace
+   33 | using ::fabs;
+      |       ~~^
+C:/esbmc-vfs/cpp\cmath:34:9: error: no member named 'fabsf' in the global namespace
+   34 | using ::fabsf;
+      |       ~~^
+C:/esbmc-vfs/cpp\cmath:35:9: error: no member named 'fabsl' in the global namespace
+   35 | using ::fabsl;
+      |       ~~^
+C:/esbmc-vfs/cpp\cmath:40:10: error: no member named 'fabsf' in the global namespace; did you mean 'fabs'?
+   40 |   return ::fabsf(num);
+      |          ^ ~~~~~
+C:/esbmc-vfs/cpp\cmath:38:14: note: 'fabs' declared here
+   38 | inline float fabs(float num)
+      |              ^
+C:/esbmc-vfs/cpp\cmath:44:10: error: no member named 'fabsl' in the global namespace; did you mean 'fabs'?
+   44 |   return ::fabsl(num);
+      |          ^ ~~~~~
+C:/esbmc-vfs/cpp\cmath:42:20: note: 'fabs' declared here
+   42 | inline long double fabs(long double num)
+      |                    ^
+C:/esbmc-vfs/cpp\cmath:86:1: error: no member named 'acosf' in the global namespace
+   86 | CIMPORT1(acos)
+      | ^~~~~~~~~~~~~~
+C:/esbmc-vfs/cpp\cmath:53:11: note: expanded from macro 'CIMPORT1'
+   53 |   using ::name##f;                                                             \
+      |         ~~^
+<scratch space>:185:1: note: expanded from here
+  185 | acosf
+      | ^
+In file included from d:\personnal desktop\lab3_code\defect_lab\fault_scenarios.cpp:1:
+In file included from d:\personnal desktop\lab3_code\defect_lab/fault_scenarios.h:4:
+In file included from C:/esbmc-vfs/cpp\map:9:
+In file included from C:/esbmc-vfs/cpp\functional:13:
+C:/esbmc-vfs/cpp\cmath:86:10: error: no member named 'acos' in the global namespace
+   86 | CIMPORT1(acos)
+      | ~~~~~~~~~^~~~~
+C:/esbmc-vfs/cpp\cmath:54:11: note: expanded from macro 'CIMPORT1'
+   54 |   using ::name;                                                                \
+      |         ~~^
+C:/esbmc-vfs/cpp\cmath:86:1: error: no member named 'acosl' in the global namespace
+   86 | CIMPORT1(acos)
+      | ^~~~~~~~~~~~~~
+C:/esbmc-vfs/cpp\cmath:55:11: note: expanded from macro 'CIMPORT1'
+   55 |   using ::name##l;                                                             \
+      |         ~~^
+<scratch space>:186:1: note: expanded from here
+  186 | acosl
+      | ^
+In file included from d:\personnal desktop\lab3_code\defect_lab\fault_scenarios.cpp:1:
+In file included from d:\personnal desktop\lab3_code\defect_lab/fault_scenarios.h:4:
+In file included from C:/esbmc-vfs/cpp\map:9:
+In file included from C:/esbmc-vfs/cpp\functional:13:
+C:/esbmc-vfs/cpp\cmath:86:1: error: no member named 'acosf' in the global namespace; did you mean 'acos'?
+   86 | CIMPORT1(acos)
+      | ^~~~~~~~~~~~~~
+C:/esbmc-vfs/cpp\cmath:58:12: note: expanded from macro 'CIMPORT1'
+   58 |     return ::name##f(num);                                                     \
+      |            ^ ~~~~~~~
+C:/esbmc-vfs/cpp\cmath:86:10: note: 'acos' declared here
+   86 | CIMPORT1(acos)
+      |          ^
+C:/esbmc-vfs/cpp\cmath:86:1: error: no member named 'acosl' in the global namespace; did you mean 'acos'?
+   86 | CIMPORT1(acos)
+      | ^~~~~~~~~~~~~~
+C:/esbmc-vfs/cpp\cmath:62:12: note: expanded from macro 'CIMPORT1'
+   62 |     return ::name##l(num);                                                     \
+      |            ^ ~~~~~~~
+C:/esbmc-vfs/cpp\cmath:86:10: note: 'acos' declared here
+   86 | CIMPORT1(acos)
+      |          ^
+C:/esbmc-vfs/cpp\cmath:87:1: error: no member named 'asinf' in the global namespace
+   87 | CIMPORT1(asin)
+      | ^~~~~~~~~~~~~~
+C:/esbmc-vfs/cpp\cmath:53:11: note: expanded from macro 'CIMPORT1'
+   53 |   using ::name##f;                                                             \
+      |         ~~^
+<scratch space>:189:1: note: expanded from here
+  189 | asinf
+      | ^
+In file included from d:\personnal desktop\lab3_code\defect_lab\fault_scenarios.cpp:1:
+In file included from d:\personnal desktop\lab3_code\defect_lab/fault_scenarios.h:4:
+In file included from C:/esbmc-vfs/cpp\map:9:
+In file included from C:/esbmc-vfs/cpp\functional:13:
+C:/esbmc-vfs/cpp\cmath:87:10: error: no member named 'asin' in the global namespace
+   87 | CIMPORT1(asin)
+      | ~~~~~~~~~^~~~~
+C:/esbmc-vfs/cpp\cmath:54:11: note: expanded from macro 'CIMPORT1'
+   54 |   using ::name;                                                                \
+      |         ~~^
+C:/esbmc-vfs/cpp\cmath:87:1: error: no member named 'asinl' in the global namespace
+   87 | CIMPORT1(asin)
+      | ^~~~~~~~~~~~~~
+C:/esbmc-vfs/cpp\cmath:55:11: note: expanded from macro 'CIMPORT1'
+   55 |   using ::name##l;                                                             \
+      |         ~~^
+<scratch space>:190:1: note: expanded from here
+  190 | asinl
+      | ^
+In file included from d:\personnal desktop\lab3_code\defect_lab\fault_scenarios.cpp:1:
+In file included from d:\personnal desktop\lab3_code\defect_lab/fault_scenarios.h:4:
+In file included from C:/esbmc-vfs/cpp\map:9:
+In file included from C:/esbmc-vfs/cpp\functional:13:
+C:/esbmc-vfs/cpp\cmath:87:1: error: no member named 'asinf' in the global namespace; did you mean 'asin'?
+   87 | CIMPORT1(asin)
+      | ^~~~~~~~~~~~~~
+C:/esbmc-vfs/cpp\cmath:58:12: note: expanded from macro 'CIMPORT1'
+   58 |     return ::name##f(num);                                                     \
+      |            ^ ~~~~~~~
+C:/esbmc-vfs/cpp\cmath:87:10: note: 'asin' declared here
+   87 | CIMPORT1(asin)
+      |          ^
+C:/esbmc-vfs/cpp\cmath:87:1: error: no member named 'asinl' in the global namespace; did you mean 'asin'?
+   87 | CIMPORT1(asin)
+      | ^~~~~~~~~~~~~~
+ESBMC version 8.8.0 64-bit x86_64 windows
+C:/esbmc-vfs/cpp\cmath:62:12: note: expanded from macro 'CIMPORT1'
+   62 |     return ::name##l(num);                                                     \
+      |            ^ ~~~~~~~
+C:/esbmc-vfs/cpp\cmath:87:10: note: 'asin' declared here
+   87 | CIMPORT1(asin)
+      |          ^
+C:/esbmc-vfs/cpp\cmath:88:1: error: no member named 'atanf' in the global namespace
+   88 | CIMPORT1(atan)
+      | ^~~~~~~~~~~~~~
+C:/esbmc-vfs/cpp\cmath:53:11: note: expanded from macro 'CIMPORT1'
+   53 |   using ::name##f;                                                             \
+      |         ~~^
+<scratch space>:193:1: note: expanded from here
+  193 | atanf
+      | ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+ERROR: PARSING ERROR

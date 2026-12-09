@@ -1,0 +1,67 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+At D:\personnal desktop\lab3_code\analysis\formal_verification\run_formal_verification.ps1:42 char:5
++     & $esbmc $source @common 2>&1 | Out-File -Encoding utf8 $log
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_uaf_ref_int.cpp
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.128s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Symex completed in: 0.000s (45 assignments)
+Caching time: 0.000s (removed 2 assertions)
+Slicing time: 0.000s (removed 36 assignments)
+Generated 13 VCC(s), 4 remaining after simplification (7 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.001s
+Building error trace
+
+[Counterexample]
+
+
+State 2 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_uaf_ref_int.cpp line 6 column 
+3 function ReadThroughReference thread 0
+----------------------------------------------------
+Violated property:
+  file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_uaf_ref_int.cpp line 6 column 3 func
+tion ReadThroughReference
+  dereference failure: invalidated dynamic object
+  CWE: CWE-416, CWE-825
+
+
+** Results:
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_uaf_ref_int.cpp, function ReadThroughRefere
+nce
+  PASSED       [ReadThroughReference.heap-object-out-of-bounds.1]         line  3  dereference failure: Access to objec
+t out of bounds: heap object
+  PASSED       [ReadThroughReference.assertion.1]                         line  3  dereference failure: Incorrect align
+ment when accessing data object
+  NOT CHECKED  [ReadThroughReference.invalidated-dynamic-object.1]        line  3  dereference failure: invalidated dyn
+amic object
+  PASSED       [ReadThroughReference.free-non-zero-offset.1]              line  5  Operand of free must have zero point
+er offset
+  NOT CHECKED  [ReadThroughReference.invalidated-dynamic-object.2]        line  5  dereference failure: invalidated dyn
+amic object
+  NOT CHECKED  [ReadThroughReference.invalidated-dynamic-object-freed.1]  line  5  dereference failure: invalidated dyn
+amic object freed
+  PASSED       [ReadThroughReference.heap-object-out-of-bounds.2]         line  6  dereference failure: Access to objec
+t out of bounds: heap object
+  PASSED       [ReadThroughReference.assertion.2]                         line  6  dereference failure: Incorrect align
+ment when accessing data object
+  FAILED       [ReadThroughReference.invalidated-dynamic-object.3]        line  6  dereference failure: invalidated dyn
+amic object
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_uaf_ref_int.cpp, function main
+  FAILED       [main.assertion.1]                                         line 11  must not read freed memory
+  NOT CHECKED  [main.memory-leak.1]                                       line 13  dereference failure: forgotten memor
+y: dynamic_1_value
+
+** 2 of 11 properties failed, 5 passed, 4 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.8.0 64-bit x86_64 windows

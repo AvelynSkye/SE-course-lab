@@ -1,0 +1,47 @@
+{
+  "1": {
+    "CWE": "CWE-401",
+    "name": "EarlyReturnMemoryLeak",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 32,
+    "At": "return false;",
+    "Evidence": "source review: new[] at line 30",
+    "Review": "ML-1: early returns bypass delete[]."
+  },
+  "2": {
+    "CWE": "CWE-415",
+    "name": "CheckpointDoubleFree",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 73,
+    "At": "delete backup_;",
+    "Evidence": "source review: Rollback deletes backup_; destructor deletes it again",
+    "Review": "DF-1: Rollback leaves dangling backup_ for destructor."
+  },
+  "3": {
+    "CWE": "CWE-476",
+    "name": "MissingRegistrationNullDereference",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 94,
+    "At": "return registration->user_id;",
+    "Evidence": "source review: nullptr branch dereferences registration",
+    "Review": "NP-1: failed lookup immediately reads null registration."
+  },
+  "4": {
+    "CWE": "CWE-476",
+    "name": "NullSummaryDereference",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 19,
+    "At": "*summary = value;",
+    "Evidence": "source review: StoreExportSummary dereferences summary without guard",
+    "Review": "NP-2: succeeded export with null summary dereferences null."
+  },
+  "5": {
+    "CWE": "CWE-416",
+    "name": "VectorReallocationUseAfterFree",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 121,
+    "At": "return selected->user_id;",
+    "Evidence": "source review: vector full before push_back",
+    "Review": "UAF-1: selected points into invalidated vector storage."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "1": {
+    "CWE": "CWE-401",
+    "name": "MemoryLeak_ML2",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 55,
+    "At": "snapshots_[{user_id, activity_id}] = snapshot;",
+    "Evidence": "esbmc_defect_ml2.log: memory-leak property failed",
+    "Review": "Overwrite loses previous snapshot; harness replaces map with vector lookup, preserving overwrite behavior."
+  },
+  "2": {
+    "CWE": "CWE-415",
+    "name": "DoubleFree_DF2",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 84,
+    "At": "ReleaseTicket(final_owner);",
+    "Evidence": "esbmc_defect_df2.log: dynamic object property failed",
+    "Review": "Both owners alias the same ticket and both are released."
+  },
+  "3": {
+    "CWE": "CWE-476",
+    "name": "NullPointer_NP1",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 94,
+    "At": "return registration->user_id;",
+    "Evidence": "esbmc_defect_np1.log: dereference property failed",
+    "Review": "Null lookup result is dereferenced in the nullptr branch."
+  },
+  "4": {
+    "CWE": "CWE-416",
+    "name": "UseAfterFree_UAF1",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 121,
+    "At": "return selected->user_id;",
+    "Evidence": "esbmc_defect_uaf1.log: Access to object out of bounds failed",
+    "Review": "Vector growth invalidates selected pointer; ESBMC reports a generic bounds property for the stale pointer."
+  }
+}

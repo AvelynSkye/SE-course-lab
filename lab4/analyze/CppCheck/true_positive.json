@@ -1,0 +1,38 @@
+{
+  "1": {
+    "CWE": "CWE-401",
+    "name": "memleak",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 32,
+    "At": "return false;",
+    "Evidence": "cppcheck_report.xml: memleak at 32",
+    "Review": "Allocated output_buffer is lost on empty-path return (ML-1)."
+  },
+  "2": {
+    "CWE": "CWE-401",
+    "name": "memleak",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 36,
+    "At": "return false;",
+    "Evidence": "cppcheck_report.xml: memleak at 36",
+    "Review": "Allocated output_buffer is lost on file-open failure (same ML-1 defect, second path)."
+  },
+  "3": {
+    "CWE": "CWE-476",
+    "name": "nullPointerRedundantCheck",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 94,
+    "At": "return registration->user_id;",
+    "Evidence": "cppcheck_report.xml: nullPointerRedundantCheck",
+    "Review": "The nullptr branch dereferences registration (NP-1)."
+  },
+  "4": {
+    "CWE": "CWE-416",
+    "name": "invalidContainer",
+    "File": "defect_lab/fault_scenarios.cpp",
+    "Line": 121,
+    "At": "return selected->user_id;",
+    "Evidence": "cppcheck_report.xml: invalidContainer",
+    "Review": "push_back exceeds reserved capacity and invalidates selected before use (UAF-1)."
+  }
+}

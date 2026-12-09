@@ -1,0 +1,94 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+所在位置 行:15 字符: 1151
++ ... _full.log'; & 'C:\Users\zzzzz\.local\share\esbmc-8.8\release\bin\esbm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_enums_single.cpp
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\
+2022\Community\VC\Tools\MSVC\14.41.34120\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol stdin declared at file C:/esbmc-vfs/libc/headers\stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file C:/esbmc-vfs/libc/headers\stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file C:/esbmc-vfs/libc/headers\stdio.h line 31 column 1
+WARNING: no definition for external symbol errno declared at file C:/esbmc-vfs/libc/library/stdlib.c line 21 column 1
+Generating GOTO Program
+GOTO program creation time: 0.349s
+GOTO program processing time: 0.015s
+Starting Bounded Model Checking
+Unwinding loop 71 iteration 1   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 2   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 3   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 4   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 5   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 6   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 7   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 8   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 9   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 10   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Unwinding loop 71 iteration 11   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Not unwinding loop 71 iteration 12   file C:/esbmc-vfs/cpp\string line 1136 column 3 function basic_string
+Symex completed in: 0.010s (291 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 289 assignments)
+Generated 230 VCC(s), 0 remaining after simplification (2 assignments)
+BMC program time: 0.010s
+
+** Results:
+C:/esbmc-vfs/cpp\ios, function ios
+  PASSED       [ios.object-out-of-bounds.1]            line  175  dereference failure: Access to object out of bounds
+  PASSED       [ios.assertion.1]                       line  175  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [ios.object-out-of-bounds.2]            line  176  dereference failure: Access to object out of bounds
+  PASSED       [ios.assertion.2]                       line  176  dereference failure: Incorrect alignment when accessi
+ng data object
+C:/esbmc-vfs/cpp\ios, function ios_base
+  PASSED       [ios_base.object-out-of-bounds.1]       line  218  dereference failure: Access to object out of bounds
+  PASSED       [ios_base.assertion.1]                  line  218  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [ios_base.object-out-of-bounds.2]       line  219  dereference failure: Access to object out of bounds
+  PASSED       [ios_base.assertion.2]                  line  219  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [ios_base.object-out-of-bounds.3]       line  220  dereference failure: Access to object out of bounds
+  PASSED       [ios_base.assertion.3]                  line  220  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [ios_base.object-out-of-bounds.4]       line  222  dereference failure: Access to object out of bounds
+  PASSED       [ios_base.assertion.4]                  line  222  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [ios_base.object-out-of-bounds.5]       line  223  dereference failure: Access to object out of bounds
+  PASSED       [ios_base.assertion.5]                  line  223  dereference failure: Incorrect alignment when accessi
+ng data object
+C:/esbmc-vfs/cpp\istream, function istream
+  PASSED       [istream.object-out-of-bounds.1]        line   38  dereference failure: Access to object out of bounds
+  PASSED       [istream.assertion.1]                   line   38  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [istream.object-out-of-bounds.2]        line   40  dereference failure: Access to object out of bounds
+  PASSED       [istream.assertion.2]                   line   40  dereference failure: Incorrect alignment when accessi
+ng data object
+C:/esbmc-vfs/cpp\ostream, function ostream
+  PASSED       [ostream.object-out-of-bounds.1]        line   33  dereference failure: Access to object out of bounds
+  PASSED       [ostream.assertion.1]                   line   33  dereference failure: Incorrect alignment when accessi
+ng data object
+C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\harness\harness_enums_single.cpp, function CheckAll
+  PASSED       [CheckAll.assertion.1]                  line   14  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [CheckAll.array-bounds-violated.1]      line   14  dereference failure: array bounds violated
+C:/esbmc-vfs/cpp\string, function basic_string
+  PASSED       [basic_string.assertion.1]              line 1129  basic_string<CharT, Traits, Alloc> invalid
+  PASSED       [basic_string.assertion.2]              line 1138  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [basic_string.array-bounds-violated.1]  line 1138  dereference failure: array bounds violated
+  PASSED       [basic_string.array-bounds-violated.2]  line 1140  array bounds violated: array lower bound
+  PASSED       [basic_string.array-bounds-violated.3]  line 1140  array bounds violated: array upper bound
+  PASSED       [basic_string.object-out-of-bounds.1]   line 1140  dereference failure: Access to object out of bounds
+  PASSED       [basic_string.assertion.3]              line 1140  dereference failure: Incorrect alignment when accessi
+ng data object
+  PASSED       [basic_string.array-bounds-violated.4]  line 1140  dereference failure: array bounds violated
+
+** 0 of 30 properties failed, 30 passed
+WARNING: the unwinding bound cut a loop short while unwinding checks were disabled, so paths past the bound were assume
+d away rather than verified; this result holds only up to that bound
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.8.0 64-bit x86_64 windows

@@ -1,0 +1,43 @@
+﻿
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(541,5): warning MSB8029: 中间目录或输出目录无法驻留在临时目录下，因为这可能会导致增量生成出现问题。 [C:\Users\zzzzz\AppData\Local\Temp\esbmc_analyze2\ZERO_CHECK.vcxproj]
+  Checking File Globs
+  1>Checking Build System
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(541,5): warning MSB8029: 中间目录或输出目录无法驻留在临时目录下，因为这可能会导致增量生成出现问题。 [C:\Users\zzzzz\AppData\Local\Temp\esbmc_analyze2\campus_core.vcxproj]
+  Building Custom Rule C:/Users/zzzzz/AppData/Local/Temp/esbmc_proj/CMakeLists.txt
+  seed.cpp
+  datetime.cpp
+  enums.cpp
+  csv_util.cpp
+  data_store.cpp
+  security.cpp
+  activity_service.cpp
+  audit_service.cpp
+  auth_service.cpp
+  background_task_service.cpp
+  notification_service.cpp
+  registration_service.cpp
+  role_service.cpp
+  service_result.cpp
+  session_service.cpp
+  stats_service.cpp
+C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\service\session_service.cpp(261,17): warning C4456: “ls”的声明隐藏了上一个本地声明 [C:\Users\zzzzz\AppData\Local\Temp\esbmc_analyze2\campus_core.vcxproj]
+      C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\service\session_service.cpp(253,9):
+      参见“ls”的声明
+  
+  ticket_service.cpp
+  正在运行 C/C++ 代码分析...
+C:\Users\zzzzz\AppData\Local\Temp\esbmc_proj\service\session_service.cpp(261): warning C6246: “ls”的局部声明遮蔽了外部作用域中具有相同名称的声明。有关其他信息，请参见此前位于“253”行(“c:\users\zzzzz\appdata\local\temp\esbmc_proj\service\session_service.cpp”中)的声明。: Lines: 253 [C:\Users\zzzzz\AppData\Local\Temp\esbmc_analyze2\campus_core.vcxproj]
+  正在生成代码...
+  campus_core.vcxproj -> C:\Users\zzzzz\AppData\Local\Temp\esbmc_analyze2\Release\campus_core.lib
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(541,5): warning MSB8029: 中间目录或输出目录无法驻留在临时目录下，因为这可能会导致增量生成出现问题。 [C:\Users\zzzzz\AppData\Local\Temp\esbmc_analyze2\campus_ticketing.vcxproj]
+  Building Custom Rule C:/Users/zzzzz/AppData/Local/Temp/esbmc_proj/CMakeLists.txt
+  main.cpp
+  console_io.cpp
+  console_view.cpp
+  console_view_admin.cpp
+  console_view_organizer.cpp
+  正在运行 C/C++ 代码分析...
+  正在生成代码...
+  campus_ticketing.vcxproj -> C:\Users\zzzzz\AppData\Local\Temp\esbmc_analyze2\Release\campus_ticketing.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(541,5): warning MSB8029: 中间目录或输出目录无法驻留在临时目录下，因为这可能会导致增量生成出现问题。 [C:\Users\zzzzz\AppData\Local\Temp\esbmc_analyze2\ALL_BUILD.vcxproj]
+  Building Custom Rule C:/Users/zzzzz/AppData/Local/Temp/esbmc_proj/CMakeLists.txt

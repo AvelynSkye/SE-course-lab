@@ -1,0 +1,11 @@
+{
+  "1": {
+    "CWE": "CWE-570",
+    "name": "knownConditionTrueFalse",
+    "File": "infra/data_store.cpp",
+    "Line": 604,
+    "At": "if (moved && !std::filesystem::exists(p, ec))",
+    "Evidence": "cppcheck_report.xml: moved is always false",
+    "Review": "moved can become true after rename(p, bak); an exception from rename(tmp, p) reaches catch with moved true."
+  }
+}

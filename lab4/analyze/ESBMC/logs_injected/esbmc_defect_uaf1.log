@@ -1,0 +1,278 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+At D:\personnal desktop\lab3_code\analysis\formal_verification\run_formal_verification.ps1:42 char:5
++     & $esbmc $source @common 2>&1 | Out-File -Encoding utf8 $log
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_promote.cpp
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\
+2022\Community\VC\Tools\MSVC\14.41.34120\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol stdin declared at file C:/esbmc-vfs/libc/headers\stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file C:/esbmc-vfs/libc/headers\stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file C:/esbmc-vfs/libc/headers\stdio.h line 31 column 1
+WARNING: no definition for external symbol errno declared at file C:/esbmc-vfs/libc/library/stdlib.c line 21 column 1
+Generating GOTO Program
+GOTO program creation time: 0.303s
+GOTO program processing time: 0.013s
+Starting Bounded Model Checking
+Unwinding loop 58 iteration 1   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 2   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 3   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 4   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 5   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 6   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 7   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 8   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 9   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_pr
+omote.cpp line 13 column 3 function PromoteAtCapacity
+Unwinding loop 58 iteration 10   file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_p
+romote.cpp line 13 column 3 function PromoteAtCapacity
+Symex completed in: 0.121s (2047 assignments)
+Caching time: 0.002s (removed 421 assertions)
+Slicing time: 0.000s (removed 1408 assignments)
+Generated 2023 VCC(s), 172 remaining after simplification (218 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.021s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:/esbmc-vfs/cpp\vector line 326 column 5 function vector thread 0
+----------------------------------------------------
+  this->buf = { .buf=( struct campus::domain::Registration *)(&dynamic_1_array[0]), ._size=0,
+    ._capacity=1 }
+
+State 154 file C:/esbmc-vfs/cpp\vector line 718 column 7 function reserve thread 0
+----------------------------------------------------
+  this->buf = { .buf=( struct campus::domain::Registration *)(&realloc_3_array[0]), ._size=10,
+    ._capacity=10 }
+
+State 171 file C:/esbmc-vfs/cpp\vector line 813 column 5 function push_back thread 0
+----------------------------------------------------
+  this->_size = 11 (00000000 00000000 00000000 00001011)
+
+State 172 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_promote.cpp line 24 colu
+mn 3 function PromoteAtCapacity thread 0
+----------------------------------------------------
+Violated property:
+  file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_promote.cpp line 24 column 3 fun
+ction PromoteAtCapacity
+  dereference failure: Access to object out of bounds
+  CWE: CWE-125, CWE-787, CWE-823
+
+
+** Results:
+C:/esbmc-vfs/cpp\ios, function ios
+  PASSED       [ios.object-out-of-bounds.1]                  line 175  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios.assertion.1]                             line 175  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios.object-out-of-bounds.2]                  line 176  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios.assertion.2]                             line 176  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\ios, function ios_base
+  PASSED       [ios_base.object-out-of-bounds.1]             line 218  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.1]                        line 218  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios_base.object-out-of-bounds.2]             line 219  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.2]                        line 219  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios_base.object-out-of-bounds.3]             line 220  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.3]                        line 220  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios_base.object-out-of-bounds.4]             line 222  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.4]                        line 222  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [ios_base.object-out-of-bounds.5]             line 223  dereference failure: Access to object out of bou
+nds
+  PASSED       [ios_base.assertion.5]                        line 223  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\istream, function istream
+  PASSED       [istream.object-out-of-bounds.1]              line  38  dereference failure: Access to object out of bou
+nds
+  PASSED       [istream.assertion.1]                         line  38  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [istream.object-out-of-bounds.2]              line  40  dereference failure: Access to object out of bou
+nds
+  PASSED       [istream.assertion.2]                         line  40  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\ostream, function ostream
+  PASSED       [ostream.object-out-of-bounds.1]              line  33  dereference failure: Access to object out of bou
+nds
+  PASSED       [ostream.assertion.1]                         line  33  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function capacity
+  PASSED       [capacity.assertion.1]                        line 694  assertion 0 <= _size && _size <= _capacity
+  PASSED       [capacity.object-out-of-bounds.1]             line 694  dereference failure: Access to object out of bou
+nds
+  PASSED       [capacity.assertion.2]                        line 694  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [capacity.object-out-of-bounds.2]             line 695  dereference failure: Access to object out of bou
+nds
+  PASSED       [capacity.assertion.3]                        line 695  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function front
+  PASSED       [front.object-out-of-bounds.1]                line 767  dereference failure: Access to object out of bou
+nds
+  PASSED       [front.assertion.1]                           line 767  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function push_back
+  PASSED       [push_back.assertion.1]                       line 798  assertion 0 <= _size
+  PASSED       [push_back.object-out-of-bounds.1]            line 798  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.2]                       line 798  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.assertion.3]                       line 799  assertion _size < VECTOR_CAPACITY
+  PASSED       [push_back.object-out-of-bounds.2]            line 799  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.4]                       line 799  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.object-out-of-bounds.3]            line 801  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.5]                       line 801  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.object-out-of-bounds.4]            line 804  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.6]                       line 804  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.object-out-of-bounds.5]            line 812  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.7]                       line 812  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [push_back.object-out-of-bounds.6]            line 813  dereference failure: Access to object out of bou
+nds
+  PASSED       [push_back.assertion.8]                       line 813  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function reserve
+  PASSED       [reserve.object-out-of-bounds.1]              line 708  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.1]                         line 708  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [reserve.object-out-of-bounds.2]              line 718  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.2]                         line 718  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [reserve.object-out-of-bounds.3]              line 718  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.3]                         line 718  dereference failure: Incorrect alignment when ac
+cessing data object
+  NOT CHECKED  [reserve.invalidated-dynamic-object.1]        line 718  dereference failure: invalidated dynamic object
+  NOT CHECKED  [reserve.invalidated-dynamic-object-freed.1]  line 718  dereference failure: invalidated dynamic object 
+freed
+  PASSED       [reserve.object-out-of-bounds.4]              line 719  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.4]                         line 719  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [reserve.object-out-of-bounds.5]              line 720  dereference failure: Access to object out of bou
+nds
+  PASSED       [reserve.assertion.5]                         line 720  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function size
+  PASSED       [size.assertion.1]                            line 632  assertion 0 <= _size
+  PASSED       [size.object-out-of-bounds.1]                 line 632  dereference failure: Access to object out of bou
+nds
+  PASSED       [size.assertion.2]                            line 632  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [size.assertion.3]                            line 633  assertion _size <= VECTOR_CAPACITY
+  PASSED       [size.object-out-of-bounds.2]                 line 633  dereference failure: Access to object out of bou
+nds
+  PASSED       [size.assertion.4]                            line 633  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [size.object-out-of-bounds.3]                 line 634  dereference failure: Access to object out of bou
+nds
+  PASSED       [size.assertion.5]                            line 634  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function vector
+  PASSED       [vector.object-out-of-bounds.1]               line 325  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.1]                          line 325  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [vector.object-out-of-bounds.2]               line 326  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.2]                          line 326  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [vector.object-out-of-bounds.3]               line 327  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.3]                          line 327  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [vector.object-out-of-bounds.4]               line 328  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.4]                          line 328  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [vector.object-out-of-bounds.5]               line 329  dereference failure: Access to object out of bou
+nds
+  PASSED       [vector.assertion.5]                          line 329  dereference failure: Incorrect alignment when ac
+cessing data object
+C:/esbmc-vfs/cpp\vector, function ~vector
+  PASSED       [~vector.object-out-of-bounds.1]              line 348  dereference failure: Access to object out of bou
+nds
+  PASSED       [~vector.assertion.1]                         line 348  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [~vector.free-non-zero-offset.1]              line 350  Operand of free must have zero pointer offset
+  PASSED       [~vector.object-out-of-bounds.2]              line 350  dereference failure: Access to object out of bou
+nds
+  PASSED       [~vector.assertion.2]                         line 350  dereference failure: Incorrect alignment when ac
+cessing data object
+  NOT CHECKED  [~vector.invalidated-dynamic-object-freed.1]  line 350  dereference failure: invalidated dynamic object 
+freed
+  PASSED       [~vector.object-out-of-bounds.3]              line 351  dereference failure: Access to object out of bou
+nds
+  PASSED       [~vector.assertion.3]                         line 351  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [~vector.object-out-of-bounds.4]              line 352  dereference failure: Access to object out of bou
+nds
+  PASSED       [~vector.assertion.4]                         line 352  dereference failure: Incorrect alignment when ac
+cessing data object
+  PASSED       [~vector.object-out-of-bounds.5]              line 353  dereference failure: Access to object out of bou
+nds
+  PASSED       [~vector.assertion.5]                         line 353  dereference failure: Incorrect alignment when ac
+cessing data object
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_promote.cpp, function PromoteAtCapacity
+  FAILED       [PromoteAtCapacity.object-out-of-bounds.1]    line  24  dereference failure: Access to object out of bou
+nds
+  PASSED       [PromoteAtCapacity.assertion.1]               line  24  dereference failure: Incorrect alignment when ac
+cessing data object
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\defect_uaf1_promote.cpp, function main
+  NOT CHECKED  [main.assertion.1]                            line  32  promotion result must not come from invalidated 
+storage
+  NOT CHECKED  [main.memory-leak.1]                          line  35  dereference failure: forgotten memory: dynamic_1
+_array
+  NOT CHECKED  [main.memory-leak.2]                          line  35  dereference failure: forgotten memory: dynamic_2
+_array
+  NOT CHECKED  [main.memory-leak.3]                          line  35  dereference failure: forgotten memory: realloc_3
+_array
+  PASSED       [main.assertion.2]                            line  35  uncaught exception
+  PASSED       [main.assertion.3]                            line  35  uncaught exception: class std::length_error
+D:\personnal desktop\lab3_code\domain/entities.h, function Registration
+  PASSED       [Registration.object-out-of-bounds.1]         line  86  dereference failure: Access to object out of bou
+nds
+  PASSED       [Registration.assertion.1]                    line  86  dereference failure: Incorrect alignment when ac
+cessing data object
+  NOT CHECKED  [Registration.null-pointer-dereference.1]     line  86  dereference failure: NULL pointer
+  NOT CHECKED  [Registration.heap-array-bounds-violated.1]   line  86  dereference failure: array bounds violated: heap
+ object
+  NOT CHECKED  [Registration.invalidated-dynamic-object.1]   line  86  dereference failure: invalidated dynamic object
+
+** 1 of 96 properties failed, 85 passed, 10 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.8.0 64-bit x86_64 windows

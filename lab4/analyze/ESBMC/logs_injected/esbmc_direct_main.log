@@ -1,0 +1,178 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+所在位置 行:15 字符: 1240
++ ... _main.log'; & $esbmc 'd:\personnal desktop\lab3_code\main.cpp' -I 'd: ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing d:\personnal desktop\lab3_code\main.cpp
+In file included from d:\personnal desktop\lab3_code\main.cpp:4:
+In file included from C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\windows.h:228:
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\stralign.h:483:16: error: use of undeclared identifi
+er '_wcsicmp'; did you mean 'ua_wcsicmp'?
+  483 |         return _wcsicmp( (LPCWSTR)String1, (LPCWSTR)String2 );
+      |                ^~~~~~~~
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\stralign.h:477:1: note: 'ua_wcsicmp' declared here
+  477 | ua_wcsicmp(
+      | ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:7:
+In file included from C:/esbmc-vfs/cpp\iostream:4:
+In file included from C:/esbmc-vfs/cpp\iomanip:5:
+In file included from C:/esbmc-vfs/cpp\ios:5:
+In file included from C:/esbmc-vfs/cpp\streambuf:12:
+In file included from C:/esbmc-vfs/cpp\char_traits.h:19:
+C:/esbmc-vfs/cpp\min_max.h:12:14: error: expected unqualified-id
+   12 | const T &max(const T &left, const T &right)
+      |              ^
+C:/esbmc-vfs/cpp\min_max.h:12:14: error: expected ')'
+C:/esbmc-vfs/cpp\min_max.h:12:10: note: to match this '('
+   12 | const T &max(const T &left, const T &right)
+      |          ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:193:31: note: expanded from macro 'max'
+  193 | #define max(a,b)            (((a) > (b)) ? (a) : (b))
+      |                               ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:7:
+In file included from C:/esbmc-vfs/cpp\iostream:4:
+In file included from C:/esbmc-vfs/cpp\iomanip:5:
+In file included from C:/esbmc-vfs/cpp\ios:5:
+In file included from C:/esbmc-vfs/cpp\streambuf:12:
+In file included from C:/esbmc-vfs/cpp\char_traits.h:19:
+C:/esbmc-vfs/cpp\min_max.h:12:10: error: expected ')'
+   12 | const T &max(const T &left, const T &right)
+      |          ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:193:35: note: expanded from macro 'max'
+  193 | #define max(a,b)            (((a) > (b)) ? (a) : (b))
+      |                                   ^
+C:/esbmc-vfs/cpp\min_max.h:12:10: note: to match this '('
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:193:30: note: expanded from macro 'max'
+  193 | #define max(a,b)            (((a) > (b)) ? (a) : (b))
+      |                              ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:7:
+In file included from C:/esbmc-vfs/cpp\iostream:4:
+In file included from C:/esbmc-vfs/cpp\iomanip:5:
+In file included from C:/esbmc-vfs/cpp\ios:5:
+In file included from C:/esbmc-vfs/cpp\streambuf:12:
+In file included from C:/esbmc-vfs/cpp\char_traits.h:19:
+C:/esbmc-vfs/cpp\min_max.h:12:10: error: expected ')'
+   12 | const T &max(const T &left, const T &right)
+      |          ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:193:42: note: expanded from macro 'max'
+  193 | #define max(a,b)            (((a) > (b)) ? (a) : (b))
+      |                                          ^
+C:/esbmc-vfs/cpp\min_max.h:12:10: note: to match this '('
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:193:29: note: expanded from macro 'max'
+  193 | #define max(a,b)            (((a) > (b)) ? (a) : (b))
+      |                             ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:7:
+In file included from C:/esbmc-vfs/cpp\iostream:4:
+In file included from C:/esbmc-vfs/cpp\iomanip:5:
+In file included from C:/esbmc-vfs/cpp\ios:5:
+In file included from C:/esbmc-vfs/cpp\streambuf:12:
+In file included from C:/esbmc-vfs/cpp\char_traits.h:19:
+C:/esbmc-vfs/cpp\min_max.h:18:14: error: expected unqualified-id
+   18 | const T &min(const T &left, const T &right)
+      |              ^
+C:/esbmc-vfs/cpp\min_max.h:18:14: error: expected ')'
+C:/esbmc-vfs/cpp\min_max.h:18:10: note: to match this '('
+   18 | const T &min(const T &left, const T &right)
+      |          ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:31: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                               ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:7:
+In file included from C:/esbmc-vfs/cpp\iostream:4:
+In file included from C:/esbmc-vfs/cpp\iomanip:5:
+In file included from C:/esbmc-vfs/cpp\ios:5:
+In file included from C:/esbmc-vfs/cpp\streambuf:12:
+In file included from C:/esbmc-vfs/cpp\char_traits.h:19:
+C:/esbmc-vfs/cpp\min_max.h:18:10: error: expected ')'
+   18 | const T &min(const T &left, const T &right)
+      |          ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:35: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                                   ^
+C:/esbmc-vfs/cpp\min_max.h:18:10: note: to match this '('
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:30: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                              ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:7:
+In file included from C:/esbmc-vfs/cpp\iostream:4:
+In file included from C:/esbmc-vfs/cpp\iomanip:5:
+In file included from C:/esbmc-vfs/cpp\ios:5:
+In file included from C:/esbmc-vfs/cpp\streambuf:12:
+In file included from C:/esbmc-vfs/cpp\char_traits.h:19:
+C:/esbmc-vfs/cpp\min_max.h:18:10: error: expected ')'
+   18 | const T &min(const T &left, const T &right)
+      |          ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:42: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                                          ^
+C:/esbmc-vfs/cpp\min_max.h:18:10: note: to match this '('
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:29: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                             ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:8:
+In file included from C:/esbmc-vfs/cpp\string:9:
+C:/esbmc-vfs/cpp\string_view:22:26: error: expected ')'
+   22 | inline size_t min(size_t a, size_t b)
+      |                          ^
+C:/esbmc-vfs/cpp\string_view:22:15: note: to match this '('
+   22 | inline size_t min(size_t a, size_t b)
+      |               ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:31: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                               ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:8:
+In file included from C:/esbmc-vfs/cpp\string:9:
+C:/esbmc-vfs/cpp\string_view:22:15: error: expected ')'
+   22 | inline size_t min(size_t a, size_t b)
+      |               ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:35: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                                   ^
+C:/esbmc-vfs/cpp\string_view:22:15: note: to match this '('
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:30: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                              ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:8:
+In file included from C:/esbmc-vfs/cpp\string:9:
+C:/esbmc-vfs/cpp\string_view:22:15: error: expected ')'
+   22 | inline size_t min(size_t a, size_t b)
+      |               ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:42: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                                          ^
+C:/esbmc-vfs/cpp\string_view:22:15: note: to match this '('
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h:197:29: note: expanded from macro 'min'
+  197 | #define min(a,b)            (((a) < (b)) ? (a) : (b))
+      |                             ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:8:
+In file included from C:/esbmc-vfs/cpp\string:9:
+C:/esbmc-vfs/cpp\string_view:24:3: error: expected expression
+   24 |   return a < b ? a : b;
+      |   ^
+C:/esbmc-vfs/cpp\string_view:25:2: error: expected ';' after top level declarator
+   25 | }
+      |  ^
+In file included from d:\personnal desktop\lab3_code\main.cpp:12:
+In file included from d:\personnal desktop\lab3_code\infra/data_store.h:6:
+In file included from C:/esbmc-vfs/cpp\map:9:
+In file included from C:/esbmc-vfs/cpp\functional:13:
+C:/esbmc-vfs/cpp\cmath:21:12: error: no member named 'fabsf' in the global namespace
+   21 |   return ::fabsf(num);
+      |            ^~~~~
+C:/esbmc-vfs/cpp\cmath:25:12: error: no member named 'fabs' in the global namespace
+   25 |   return ::fabs(num);
+      |            ^~~~
+C:/esbmc-vfs/cpp\cmath:29:12: error: no member named 'fabsl' in the global namespace
+   29 |   return ::fabsl(num);
+      |            ^~~~~
+C:/esbmc-vfs/cpp\cmath:33:9: error: no member named 'fabs' in the global namespace
+   33 | using ::fabs;
+      |       ~~^
+C:/esbmc-vfs/cpp\cmath:34:9: error: no member named 'fabsf' in the global namespace
+   34 | using ::fabsf;
+      |       ~~^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+ERROR: PARSING ERROR
+ESBMC version 8.8.0 64-bit x86_64 windows

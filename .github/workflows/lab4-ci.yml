@@ -1,0 +1,30 @@
+name: Lab 4 C++ CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lab4/project/**'
+      - '.github/workflows/lab4-ci.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'lab4/project/**'
+      - '.github/workflows/lab4-ci.yml'
+
+jobs:
+  build-and-test:
+    name: Build and run CTest
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Configure CMake
+        run: >-
+          cmake -S lab4/project -B build/lab4
+          -G "Visual Studio 17 2022" -A x64 -DBUILD_TESTING=ON
+      - name: Build Release configuration
+        run: cmake --build build/lab4 --config Release --parallel 4
+      - name: Run all tests
+        run: ctest --test-dir build/lab4 -C Release --output-on-failure

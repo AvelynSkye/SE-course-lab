@@ -1,0 +1,173 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+At D:\personnal desktop\lab3_code\analysis\formal_verification\run_formal_verification.ps1:42 char:5
++     & $esbmc $source @common 2>&1 | Out-File -Encoding utf8 $log
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_uaf_ref_string.cpp
+Converting
+WARNING: no definition for external symbol stdin declared at file C:/esbmc-vfs/libc/headers\stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file C:/esbmc-vfs/libc/headers\stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file C:/esbmc-vfs/libc/headers\stdio.h line 31 column 1
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files\Microsoft Visual Studio\
+2022\Community\VC\Tools\MSVC\14.41.34120\include\vcruntime.h line 392 column 1
+WARNING: no definition for external symbol errno declared at file C:/esbmc-vfs/libc/library/stdlib.c line 21 column 1
+Generating GOTO Program
+GOTO program creation time: 0.287s
+GOTO program processing time: 0.011s
+Starting Bounded Model Checking
+Unwinding loop 28 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 28 iteration 2   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 28 iteration 3   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 28 iteration 4   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 28 iteration 5   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 28 iteration 6   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 28 iteration 7   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 28 iteration 8   file C:/esbmc-vfs/libc/library/string.c line 93 column 3 function strlen
+Unwinding loop 26 iteration 1   file C:/esbmc-vfs/libc/library/string.c line 34 column 3 function strcpy
+Unwinding loop 26 iteration 2   file C:/esbmc-vfs/libc/library/string.c line 34 column 3 function strcpy
+Unwinding loop 26 iteration 3   file C:/esbmc-vfs/libc/library/string.c line 34 column 3 function strcpy
+Unwinding loop 26 iteration 4   file C:/esbmc-vfs/libc/library/string.c line 34 column 3 function strcpy
+Unwinding loop 26 iteration 5   file C:/esbmc-vfs/libc/library/string.c line 34 column 3 function strcpy
+Unwinding loop 26 iteration 6   file C:/esbmc-vfs/libc/library/string.c line 34 column 3 function strcpy
+Unwinding loop 26 iteration 7   file C:/esbmc-vfs/libc/library/string.c line 34 column 3 function strcpy
+Unwinding loop 26 iteration 8   file C:/esbmc-vfs/libc/library/string.c line 34 column 3 function strcpy
+Symex completed in: 0.010s (315 assignments)
+Caching time: 0.000s (removed 5 assertions)
+Slicing time: 0.002s (removed 282 assignments)
+Generated 236 VCC(s), 12 remaining after simplification (28 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Building error trace
+
+[Counterexample]
+
+
+State 10 file C:/esbmc-vfs/cpp\string line 1713 column 3 function size thread 0
+----------------------------------------------------
+Violated property:
+  file C:/esbmc-vfs/cpp\string line 1713 column 3 function size
+  dereference failure: invalidated dynamic object
+  CWE: CWE-416, CWE-825
+
+
+** Results:
+C:/esbmc-vfs/cpp\ios, function ios
+  PASSED       [ios.object-out-of-bounds.1]                                      line  175  dereference failure: Access
+ to object out of bounds
+  PASSED       [ios.assertion.1]                                                 line  175  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [ios.object-out-of-bounds.2]                                      line  176  dereference failure: Access
+ to object out of bounds
+  PASSED       [ios.assertion.2]                                                 line  176  dereference failure: Incorr
+ect alignment when accessing data object
+C:/esbmc-vfs/cpp\ios, function ios_base
+  PASSED       [ios_base.object-out-of-bounds.1]                                 line  218  dereference failure: Access
+ to object out of bounds
+  PASSED       [ios_base.assertion.1]                                            line  218  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [ios_base.object-out-of-bounds.2]                                 line  219  dereference failure: Access
+ to object out of bounds
+  PASSED       [ios_base.assertion.2]                                            line  219  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [ios_base.object-out-of-bounds.3]                                 line  220  dereference failure: Access
+ to object out of bounds
+  PASSED       [ios_base.assertion.3]                                            line  220  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [ios_base.object-out-of-bounds.4]                                 line  222  dereference failure: Access
+ to object out of bounds
+  PASSED       [ios_base.assertion.4]                                            line  222  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [ios_base.object-out-of-bounds.5]                                 line  223  dereference failure: Access
+ to object out of bounds
+  PASSED       [ios_base.assertion.5]                                            line  223  dereference failure: Incorr
+ect alignment when accessing data object
+C:/esbmc-vfs/cpp\istream, function istream
+  PASSED       [istream.object-out-of-bounds.1]                                  line   38  dereference failure: Access
+ to object out of bounds
+  PASSED       [istream.assertion.1]                                             line   38  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [istream.object-out-of-bounds.2]                                  line   40  dereference failure: Access
+ to object out of bounds
+  PASSED       [istream.assertion.2]                                             line   40  dereference failure: Incorr
+ect alignment when accessing data object
+C:/esbmc-vfs/cpp\ostream, function ostream
+  PASSED       [ostream.object-out-of-bounds.1]                                  line   33  dereference failure: Access
+ to object out of bounds
+  PASSED       [ostream.assertion.1]                                             line   33  dereference failure: Incorr
+ect alignment when accessing data object
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_uaf_ref_string.cpp, function ReadStringMemb
+erAfterDelete
+  PASSED       [ReadStringMemberAfterDelete.heap-object-out-of-bounds.1]         line   11  dereference failure: Access
+ to object out of bounds: heap object
+  NOT CHECKED  [ReadStringMemberAfterDelete.invalidated-dynamic-object.1]        line   11  dereference failure: invali
+dated dynamic object
+  PASSED       [ReadStringMemberAfterDelete.heap-object-out-of-bounds.2]         line   12  dereference failure: Access
+ to object out of bounds: heap object
+  PASSED       [ReadStringMemberAfterDelete.assertion.1]                         line   12  dereference failure: Incorr
+ect alignment when accessing data object
+  NOT CHECKED  [ReadStringMemberAfterDelete.invalidated-dynamic-object.2]        line   12  dereference failure: invali
+dated dynamic object
+  PASSED       [ReadStringMemberAfterDelete.free-non-zero-offset.1]              line   15  Operand of free must have z
+ero pointer offset
+  NOT CHECKED  [ReadStringMemberAfterDelete.invalidated-dynamic-object.3]        line   15  dereference failure: invali
+dated dynamic object
+  NOT CHECKED  [ReadStringMemberAfterDelete.invalidated-dynamic-object-freed.1]  line   15  dereference failure: invali
+dated dynamic object freed
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_uaf_ref_string.cpp, function main
+  FAILED       [main.assertion.1]                                                line   21  must not read freed string
+  NOT CHECKED  [main.memory-leak.1]                                              line   23  dereference failure: forgot
+ten memory: dynamic_1_value
+C:/esbmc-vfs/cpp\string, function basic_string
+  PASSED       [basic_string.object-out-of-bounds.1]                             line 1120  dereference failure: Access
+ to object out of bounds
+  PASSED       [basic_string.assertion.1]                                        line 1120  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [basic_string.object-out-of-bounds.2]                             line 1122  dereference failure: Access
+ to object out of bounds
+  PASSED       [basic_string.assertion.2]                                        line 1122  dereference failure: Incorr
+ect alignment when accessing data object
+C:/esbmc-vfs/cpp\string, function operator=
+  PASSED       [operator=.assertion.1]                                           line 1567  The parameter must be diffe
+rent than NULL
+  PASSED       [operator=.heap-object-out-of-bounds.1]                           line 1568  dereference failure: Access
+ to object out of bounds: heap object
+  PASSED       [operator=.assertion.2]                                           line 1568  dereference failure: Incorr
+ect alignment when accessing data object
+  NOT CHECKED  [operator=.invalidated-dynamic-object.1]                          line 1568  dereference failure: invali
+dated dynamic object
+C:/esbmc-vfs/cpp\string, function size
+  PASSED       [size.heap-object-out-of-bounds.1]                                line 1713  dereference failure: Access
+ to object out of bounds: heap object
+  PASSED       [size.assertion.1]                                                line 1713  dereference failure: Incorr
+ect alignment when accessing data object
+  FAILED       [size.invalidated-dynamic-object.1]                               line 1713  dereference failure: invali
+dated dynamic object
+C:/esbmc-vfs/libc/library/string.c, function strcpy
+  PASSED       [strcpy.assertion.1]                                              line   31  Source pointer is null
+  PASSED       [strcpy.heap-object-out-of-bounds.1]                              line   37  dereference failure: Access
+ to object out of bounds: heap object
+  PASSED       [strcpy.assertion.2]                                              line   37  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [strcpy.array-bounds-violated.1]                                  line   37  dereference failure: array 
+bounds violated
+  NOT CHECKED  [strcpy.invalidated-dynamic-object.1]                             line   37  dereference failure: invali
+dated dynamic object
+  PASSED       [strcpy.assertion.3]                                              line   40  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [strcpy.array-bounds-violated.2]                                  line   40  dereference failure: array 
+bounds violated
+C:/esbmc-vfs/libc/library/string.c, function strlen
+  PASSED       [strlen.assertion.1]                                              line   93  dereference failure: Incorr
+ect alignment when accessing data object
+  PASSED       [strlen.array-bounds-violated.1]                                  line   93  dereference failure: array 
+bounds violated
+
+** 2 of 50 properties failed, 41 passed, 7 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.8.0 64-bit x86_64 windows

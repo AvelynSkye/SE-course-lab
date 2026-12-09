@@ -1,0 +1,11 @@
+{
+  "1": {
+    "CWE": "CWE-20",
+    "name": "SpreadsheetFormulaPrefixBypass",
+    "File": "service/stats_service.cpp",
+    "Line": 91,
+    "At": "while (pos < value.size() &&",
+    "Evidence": "ESBMC esbmc_spreadsheet.log: assertion IsSafeCell(SpreadsheetCell(\"\\n=1+1\")) failed",
+    "Review": "Source confirms newline bypasses prefix check; assertion failure is a real property violation. Exploitability depends on spreadsheet import behavior."
+  }
+}

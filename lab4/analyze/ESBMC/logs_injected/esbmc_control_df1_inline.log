@@ -1,0 +1,77 @@
+﻿esbmc.exe : Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+At D:\personnal desktop\lab3_code\analysis\formal_verification\run_formal_verification.ps1:42 char:5
++     & $esbmc $source @common 2>&1 | Out-File -Encoding utf8 $log
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Target: 64-bit ... with esbmclibc:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Parsing D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_df1_inline.cpp
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.131s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.000s (50 assignments)
+Caching time: 0.000s (removed 3 assertions)
+Slicing time: 0.000s (removed 40 assignments)
+Generated 25 VCC(s), 3 remaining after simplification (7 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Building error trace
+
+[Counterexample]
+
+
+State 2 file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_df1_inline.cpp line 9 column 2
+4 function ~StateCheckpoint thread 0
+----------------------------------------------------
+Violated property:
+  file D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_df1_inline.cpp line 9 column 24 func
+tion ~StateCheckpoint
+  dereference failure: invalidated dynamic object
+  CWE: CWE-416, CWE-825
+
+
+** Results:
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_df1_inline.cpp, function Rollback
+  PASSED       [Rollback.free-non-zero-offset.1]                      line 10  Operand of free must have zero pointer o
+ffset
+  PASSED       [Rollback.object-out-of-bounds.1]                      line 10  dereference failure: Access to object ou
+t of bounds
+  PASSED       [Rollback.assertion.1]                                 line 10  dereference failure: Incorrect alignment
+ when accessing data object
+  NOT CHECKED  [Rollback.invalidated-dynamic-object.1]                line 10  dereference failure: invalidated dynamic
+ object
+  NOT CHECKED  [Rollback.invalidated-dynamic-object-freed.1]          line 10  dereference failure: invalidated dynamic
+ object freed
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_df1_inline.cpp, function StateCheckpoint
+  PASSED       [StateCheckpoint.heap-object-out-of-bounds.1]          line  8  dereference failure: Access to object ou
+t of bounds: heap object
+  NOT CHECKED  [StateCheckpoint.invalidated-dynamic-object.1]         line  8  dereference failure: invalidated dynamic
+ object
+  PASSED       [StateCheckpoint.object-out-of-bounds.1]               line  8  dereference failure: Access to object ou
+t of bounds
+  PASSED       [StateCheckpoint.assertion.1]                          line  8  dereference failure: Incorrect alignment
+ when accessing data object
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_df1_inline.cpp, function main
+  NOT CHECKED  [main.memory-leak.1]                                   line 24  dereference failure: forgotten memory: d
+ynamic_1_value
+D:\personnal desktop\lab3_code\analysis\formal_verification\harness\control_df1_inline.cpp, function ~StateCheckpoint
+  PASSED       [~StateCheckpoint.free-non-zero-offset.1]              line  9  Operand of free must have zero pointer o
+ffset
+  PASSED       [~StateCheckpoint.object-out-of-bounds.1]              line  9  dereference failure: Access to object ou
+t of bounds
+  PASSED       [~StateCheckpoint.assertion.1]                         line  9  dereference failure: Incorrect alignment
+ when accessing data object
+  FAILED       [~StateCheckpoint.invalidated-dynamic-object.1]        line  9  dereference failure: invalidated dynamic
+ object
+  NOT CHECKED  [~StateCheckpoint.invalidated-dynamic-object-freed.1]  line  9  dereference failure: invalidated dynamic
+ object freed
+
+** 1 of 15 properties failed, 9 passed, 5 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.8.0 64-bit x86_64 windows

@@ -1,0 +1,46 @@
+﻿
+  Checking File Globs
+  1>Checking Build System
+  Building Custom Rule D:/personnal desktop/lab3_code/CMakeLists.txt
+  seed.cpp
+  datetime.cpp
+  enums.cpp
+  csv_util.cpp
+  data_store.cpp
+  security.cpp
+  activity_service.cpp
+  audit_service.cpp
+  auth_service.cpp
+  background_task_service.cpp
+  notification_service.cpp
+  registration_service.cpp
+  role_service.cpp
+  service_result.cpp
+  session_service.cpp
+  stats_service.cpp
+D:\personnal desktop\lab3_code\service\session_service.cpp(261,17): warning C4456: “ls”的声明隐藏了上一个本地声明 [D:\personnal desktop\lab3_code\build-analyze\campus_core.vcxproj]
+      D:\personnal desktop\lab3_code\service\session_service.cpp(253,9):
+      参见“ls”的声明
+  
+  ticket_service.cpp
+  正在运行 C/C++ 代码分析...
+D:\personnal desktop\lab3_code\service\session_service.cpp(261): warning C6246: “ls”的局部声明遮蔽了外部作用域中具有相同名称的声明。有关其他信息，请参见此前位于“253”行(“d:\personnal desktop\lab3_code\service\session_service.cpp”中)的声明。: Lines: 253 [D:\personnal desktop\lab3_code\build-analyze\campus_core.vcxproj]
+  正在生成代码...
+  campus_core.vcxproj -> D:\personnal desktop\lab3_code\build-analyze\Release\campus_core.lib
+  Building Custom Rule D:/personnal desktop/lab3_code/CMakeLists.txt
+  Building Custom Rule D:/personnal desktop/lab3_code/CMakeLists.txt
+  main.cpp
+  main.cpp
+  fault_scenarios.cpp
+  console_io.cpp
+  正在运行 C/C++ 代码分析...
+  console_view.cpp
+  console_view_admin.cpp
+D:\personnal desktop\lab3_code\defect_lab\fault_scenarios.cpp(94): warning C6011: 取消对 NULL 指针“registration”的引用。: Lines: 91, 93, 94 [D:\personnal desktop\lab3_code\build-analyze\campus_defect_lab.vcxproj]
+  正在生成代码...
+  console_view_organizer.cpp
+  正在运行 C/C++ 代码分析...
+  campus_defect_lab.vcxproj -> D:\personnal desktop\lab3_code\build-analyze\Release\campus_defect_lab.exe
+  正在生成代码...
+  campus_ticketing.vcxproj -> D:\personnal desktop\lab3_code\build-analyze\Release\campus_ticketing.exe
+  Building Custom Rule D:/personnal desktop/lab3_code/CMakeLists.txt

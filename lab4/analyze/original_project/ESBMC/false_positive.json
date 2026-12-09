@@ -1,0 +1,11 @@
+{
+  "1": {
+    "CWE": "CWE-20",
+    "name": "CsvIntegerParseAssertion",
+    "File": "infra/csv_util.cpp",
+    "Line": 100,
+    "At": "bool ParseIntValue(const std::string& txt, int* val) {",
+    "Evidence": "ESBMC esbmc_csv_parse.log: ParseIntValue(\"42\", &i) assertion failed",
+    "Review": "Native std::istringstream extraction parses 42 successfully; ESBMC C++ stream model yields a spurious assertion failure."
+  }
+}

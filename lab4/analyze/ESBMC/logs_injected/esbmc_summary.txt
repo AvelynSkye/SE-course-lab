@@ -1,0 +1,26 @@
+﻿
+Harness                     ExitCode Result                                                                                      
+-------                     -------- ------                                                                                      
+enums                              0 ** Results: | ** 0 of 30 properties failed, 30 passed | VERIFICATION SUCCESSFUL             
+security                           0 ** Results: | ** 0 of 34 properties failed, 34 passed | VERIFICATION SUCCESSFUL             
+rules                              0 ** Results: | ** 0 of 127 properties failed, 127 passed | VERIFICATION SUCCESSFUL           
+spreadsheet                        1 ** Results: | ** 1 of 77 properties failed, 76 passed | VERIFICATION FAILED                 
+csv_parse                          1 ** Results: | ** 5 of 116 properties failed, 110 passed, 1 not checked | VERIFICATION FAILED
+defect_ml1                         1 ** Results: | ** 1 of 33 properties failed, 32 passed | VERIFICATION FAILED                 
+defect_ml2                         1 ** Results: | ** 3 of 99 properties failed, 78 passed, 18 not checked | VERIFICATION FAILED 
+defect_df1                         0 ** Results: | ** 0 of 14 properties failed, 14 passed | VERIFICATION SUCCESSFUL             
+defect_df2                         1 ** Results: | ** 1 of 35 properties failed, 30 passed, 4 not checked | VERIFICATION FAILED  
+defect_np1                         1 ** Results: | ** 1 of 82 properties failed, 64 passed, 17 not checked | VERIFICATION FAILED 
+defect_np2                         0 ** Results: | ** 0 of 28 properties failed, 28 passed | VERIFICATION SUCCESSFUL             
+defect_uaf1                        1 ** Results: | ** 1 of 96 properties failed, 85 passed, 10 not checked | VERIFICATION FAILED 
+defect_uaf2                        0 ** Results: | ** 0 of 34 properties failed, 34 passed | VERIFICATION SUCCESSFUL             
+control_np2_int                    1 ** Results: | ** 1 of 2 properties failed, 1 passed | VERIFICATION FAILED                   
+control_np2_string_short           1 ** Results: | ** 2 of 31 properties failed, 29 passed | VERIFICATION FAILED                 
+control_np2_string_long            0 ** Results: | ** 0 of 23 properties failed, 23 passed | VERIFICATION SUCCESSFUL             
+control_uaf_ref_int                1 ** Results: | ** 2 of 11 properties failed, 5 passed, 4 not checked | VERIFICATION FAILED   
+control_uaf_ref_string             1 ** Results: | ** 2 of 50 properties failed, 41 passed, 7 not checked | VERIFICATION FAILED  
+control_uaf_ref_string_long        0 ** Results: | ** 0 of 32 properties failed, 32 passed | VERIFICATION SUCCESSFUL             
+control_df1_inline                 1 ** Results: | ** 1 of 15 properties failed, 9 passed, 5 not checked | VERIFICATION FAILED   
+
+
+

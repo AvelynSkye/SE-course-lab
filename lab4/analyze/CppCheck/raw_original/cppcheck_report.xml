@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.22.0"/>
+    <errors>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="10867355228425284501" file0="app/seed.cpp">
+            <location file="app/seed.cpp" line="99" column="55"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;!StrictBool(row[i],&amp;v)&apos; is always false" verbose="Condition &apos;!StrictBool(row[i],&amp;v)&apos; is always false" cwe="570" hash="7604591915824567018" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="112" column="13" info="Condition &apos;!StrictBool(row[i],&amp;v)&apos; is always false"/>
+            <location file="infra/data_store.cpp" line="112" column="24" info="Calling function &apos;StrictBool&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;!StrictId(txt,&amp;val)&apos; is always false" verbose="Condition &apos;!StrictId(txt,&amp;val)&apos; is always false" cwe="570" hash="11359529164126368579" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="141" column="7" info="Condition &apos;!StrictId(txt,&amp;val)&apos; is always false"/>
+            <location file="infra/data_store.cpp" line="141" column="16" info="Calling function &apos;StrictId&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[4],&amp;status)&apos; is always true" verbose="Condition &apos;StrictInt(x[4],&amp;status)&apos; is always true" cwe="571" hash="11589798591971976324" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="161" column="16" info="Condition &apos;StrictInt(x[4],&amp;status)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="161" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[1],&amp;rl)&apos; is always true" verbose="Condition &apos;StrictInt(x[1],&amp;rl)&apos; is always true" cwe="571" hash="953220553873822259" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="178" column="16" info="Condition &apos;StrictInt(x[1],&amp;rl)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="178" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[2],&amp;status)&apos; is always true" verbose="Condition &apos;StrictInt(x[2],&amp;status)&apos; is always true" cwe="571" hash="1773310867601002774" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="193" column="16" info="Condition &apos;StrictInt(x[2],&amp;status)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="193" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true" verbose="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true" cwe="571" hash="15317494784645789007" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="211" column="16" info="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="211" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[2],&amp;status)&apos; is always true" verbose="Condition &apos;StrictInt(x[2],&amp;status)&apos; is always true" cwe="571" hash="14831136925433450842" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="287" column="16" info="Condition &apos;StrictInt(x[2],&amp;status)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="287" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[5],&amp;status)&apos; is always true" verbose="Condition &apos;StrictInt(x[5],&amp;status)&apos; is always true" cwe="571" hash="14259899481902043967" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="307" column="16" info="Condition &apos;StrictInt(x[5],&amp;status)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="307" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true" verbose="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true" cwe="571" hash="9908426982937183581" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="326" column="16" info="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="326" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[2],&amp;typ)&apos; is always true" verbose="Condition &apos;StrictInt(x[2],&amp;typ)&apos; is always true" cwe="571" hash="3861676944742473707" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="354" column="16" info="Condition &apos;StrictInt(x[2],&amp;typ)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="354" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[3],&amp;res)&apos; is always true" verbose="Condition &apos;StrictInt(x[3],&amp;res)&apos; is always true" cwe="571" hash="10641854276044602113" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="374" column="16" info="Condition &apos;StrictInt(x[3],&amp;res)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="374" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true" verbose="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true" cwe="571" hash="18222651762848801167" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="407" column="16" info="Condition &apos;StrictInt(x[3],&amp;status)&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="407" column="16" info="Calling function &apos;StrictInt&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;!tmp.LoadRaw(dir)&apos; is always false" verbose="Condition &apos;!tmp.LoadRaw(dir)&apos; is always false" cwe="570" hash="10785470783728179500" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="565" column="9" info="Condition &apos;!tmp.LoadRaw(dir)&apos; is always false"/>
+            <location file="infra/data_store.cpp" line="565" column="21" info="Calling function &apos;LoadRaw&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;moved&apos; is always false" verbose="Condition &apos;moved&apos; is always false" cwe="570" hash="2619434478096960713" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="604" column="9" info="Condition &apos;moved&apos; is always false"/>
+            <location file="infra/data_store.cpp" line="581" column="16" info="Assignment &apos;moved=false&apos;, assigned value is 0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;!StrictId(r.request_hash.substr(a+1,b-a-1),&amp;sid)&apos; is always false" verbose="Condition &apos;!StrictId(r.request_hash.substr(a+1,b-a-1),&amp;sid)&apos; is always false" cwe="570" hash="2525337498355583515" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="818" column="9" info="Condition &apos;!StrictId(r.request_hash.substr(a+1,b-a-1),&amp;sid)&apos; is always false"/>
+            <location file="infra/data_store.cpp" line="818" column="18" info="Calling function &apos;StrictId&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;!StrictId(r.request_hash.substr(b+1),&amp;cid)&apos; is always false" verbose="Condition &apos;!StrictId(r.request_hash.substr(b+1),&amp;cid)&apos; is always false" cwe="570" hash="17350263919276777302" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="819" column="9" info="Condition &apos;!StrictId(r.request_hash.substr(b+1),&amp;cid)&apos; is always false"/>
+            <location file="infra/data_store.cpp" line="819" column="18" info="Calling function &apos;StrictId&apos; returns 1"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;ok&apos; is always true" verbose="Condition &apos;ok&apos; is always true" cwe="571" hash="10170372381688551943" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="837" column="69" info="Condition &apos;ok&apos; is always true"/>
+            <location file="infra/data_store.cpp" line="835" column="13" info="Assignment &apos;ok=true&apos;, assigned value is 1"/>
+        </error>
+        <error id="shadowFunction" severity="style" msg="Local variable &apos;user_roles&apos; shadows outer function" verbose="Local variable &apos;user_roles&apos; shadows outer function" cwe="398" hash="3619641968544435113" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="911" column="40" info="Shadow local variable"/>
+            <location file="infra/data_store.h" line="25" column="34" info="Shadowed function"/>
+            <symbol>user_roles</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="9025691997714080705" file0="infra/data_store.cpp">
+            <location file="domain/entity_queries.h" line="17" column="26"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="10619166207291214398" file0="infra/data_store.cpp">
+            <location file="domain/entity_queries.h" line="25" column="26"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="7468630528493542973" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="882" column="50"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="8169376181687424055" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="909" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="1524042697162721905" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="914" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="12798377114894832261" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="920" column="59"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="10832661603536103519" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="980" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="13067007718453154412" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="984" column="29"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="13161002628461859856" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="989" column="30"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="518573731372164649" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="1025" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="9466418240637620029" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="1030" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="4548836693683802091" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="1070" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="13943238610508428193" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="1080" column="27"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="12928319016940058985" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="1084" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="16095365444078671729" file0="infra/data_store.cpp">
+            <location file="infra/data_store.cpp" line="1087" column="7"/>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;Withdraw&apos; argument 1 names different: declaration &apos;organizer_id&apos; definition &apos;user_id&apos;." verbose="Function &apos;Withdraw&apos; argument 1 names different: declaration &apos;organizer_id&apos; definition &apos;user_id&apos;." cwe="628" hash="12843332433961393057" inconclusive="true" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="629" column="52"/>
+            <location file="service/activity_service.h" line="47" column="37"/>
+            <symbol>Withdraw</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;vers&apos; can be declared as reference to const" verbose="Variable &apos;vers&apos; can be declared as reference to const" cwe="398" hash="6741100527867158185" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="762" column="41" info="Variable &apos;vers&apos; can be declared as reference to const"/>
+            <symbol>vers</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;acts&apos; can be declared as reference to const" verbose="Variable &apos;acts&apos; can be declared as reference to const" cwe="398" hash="6707240671548930558" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="780" column="34" info="Variable &apos;acts&apos; can be declared as reference to const"/>
+            <symbol>acts</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;vers&apos; can be declared as reference to const" verbose="Variable &apos;vers&apos; can be declared as reference to const" cwe="398" hash="9535853602126367597" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="853" column="41" info="Variable &apos;vers&apos; can be declared as reference to const"/>
+            <symbol>vers</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;v&apos; can be declared as pointer to const" verbose="Variable &apos;v&apos; can be declared as pointer to const" cwe="398" hash="9330967143507576151" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="277" column="9" info="Variable &apos;v&apos; can be declared as pointer to const"/>
+            <symbol>v</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ov&apos; can be declared as pointer to const" verbose="Variable &apos;ov&apos; can be declared as pointer to const" cwe="398" hash="4779884730031732374" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="318" column="15" info="Variable &apos;ov&apos; can be declared as pointer to const"/>
+            <symbol>ov</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ov&apos; can be declared as pointer to const" verbose="Variable &apos;ov&apos; can be declared as pointer to const" cwe="398" hash="5649485557535594918" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="404" column="13" info="Variable &apos;ov&apos; can be declared as pointer to const"/>
+            <symbol>ov</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;oa&apos; can be declared as pointer to const" verbose="Variable &apos;oa&apos; can be declared as pointer to const" cwe="398" hash="3870807246863891153" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="408" column="13" info="Variable &apos;oa&apos; can be declared as pointer to const"/>
+            <symbol>oa</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;a&apos; can be declared as pointer to const" verbose="Variable &apos;a&apos; can be declared as pointer to const" cwe="398" hash="7882655643773779883" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="430" column="9" info="Variable &apos;a&apos; can be declared as pointer to const"/>
+            <symbol>a</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;old&apos; can be declared as pointer to const" verbose="Variable &apos;old&apos; can be declared as pointer to const" cwe="398" hash="17135611843464296499" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="431" column="9" info="Variable &apos;old&apos; can be declared as pointer to const"/>
+            <symbol>old</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;act&apos; can be declared as pointer to const" verbose="Variable &apos;act&apos; can be declared as pointer to const" cwe="398" hash="11358471950060417379" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="490" column="21" info="Variable &apos;act&apos; can be declared as pointer to const"/>
+            <symbol>act</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;act&apos; can be declared as pointer to const" verbose="Variable &apos;act&apos; can be declared as pointer to const" cwe="398" hash="2689243339963551221" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="528" column="21" info="Variable &apos;act&apos; can be declared as pointer to const"/>
+            <symbol>act</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;prev&apos; can be declared as pointer to const" verbose="Variable &apos;prev&apos; can be declared as pointer to const" cwe="398" hash="18244220899363190454" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="594" column="11" info="Variable &apos;prev&apos; can be declared as pointer to const"/>
+            <symbol>prev</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;v&apos; can be declared as pointer to const" verbose="Variable &apos;v&apos; can be declared as pointer to const" cwe="398" hash="8013167822659145701" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="812" column="11" info="Variable &apos;v&apos; can be declared as pointer to const"/>
+            <symbol>v</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ver&apos; can be declared as pointer to const" verbose="Variable &apos;ver&apos; can be declared as pointer to const" cwe="398" hash="10219595537388653485" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="904" column="28" info="Variable &apos;ver&apos; can be declared as pointer to const"/>
+            <symbol>ver</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="4497193271473460073" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="66" column="24"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="6856391649549683117" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="109" column="3"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="9524607397744502669" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="124" column="76"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="1499056215525351044" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="144" column="9"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="14236126962715821495" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="157" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::copy_if algorithm instead of a raw loop." verbose="Consider using std::copy_if algorithm instead of a raw loop." cwe="398" hash="528778973935454354" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="292" column="9"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="11081377481358763106" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="337" column="11"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="185568359695151440" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="376" column="13"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="10118087304909784489" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="397" column="9"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="5605113646770818754" file0="service/activity_service.cpp">
+            <location file="service/activity_service.cpp" line="879" column="69"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="13273687958269035509" file0="service/auth_service.cpp">
+            <location file="service/auth_service.cpp" line="219" column="37"/>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;Enqueue&apos; argument 1 names different: declaration &apos;task_type&apos; definition &apos;typ&apos;." verbose="Function &apos;Enqueue&apos; argument 1 names different: declaration &apos;task_type&apos; definition &apos;typ&apos;." cwe="628" hash="6024035571570255615" inconclusive="true" file0="service/background_task_service.cpp">
+            <location file="service/background_task_service.cpp" line="31" column="56"/>
+            <location file="service/background_task_service.h" line="39" column="35"/>
+            <symbol>Enqueue</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="6231794433381612374" file0="service/background_task_service.cpp">
+            <location file="service/background_task_service.cpp" line="48" column="9"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="4923461244577837776" file0="service/background_task_service.cpp">
+            <location file="service/background_task_service.cpp" line="55" column="75"/>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;xsAll&apos; can be declared as reference to const" verbose="Variable &apos;xsAll&apos; can be declared as reference to const" cwe="398" hash="14777988708846716719" file0="service/notification_service.cpp">
+            <location file="service/notification_service.cpp" line="108" column="38" info="Variable &apos;xsAll&apos; can be declared as reference to const"/>
+            <symbol>xsAll</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;xsAll&apos; can be declared as reference to const" verbose="Variable &apos;xsAll&apos; can be declared as reference to const" cwe="398" hash="419497632075505315" file0="service/notification_service.cpp">
+            <location file="service/notification_service.cpp" line="126" column="38" info="Variable &apos;xsAll&apos; can be declared as reference to const"/>
+            <symbol>xsAll</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::copy_if algorithm instead of a raw loop." verbose="Consider using std::copy_if algorithm instead of a raw loop." cwe="398" hash="7880492115413627229" file0="service/notification_service.cpp">
+            <location file="service/notification_service.cpp" line="32" column="34"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::all_of or std::none_of algorithm instead of a raw loop." verbose="Consider using std::all_of or std::none_of algorithm instead of a raw loop." cwe="398" hash="6545287218346888277" file0="service/notification_service.cpp">
+            <location file="service/notification_service.cpp" line="46" column="3"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="9859774811231009472" file0="service/notification_service.cpp">
+            <location file="service/notification_service.cpp" line="73" column="3"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="11163332183349129724" file0="service/notification_service.cpp">
+            <location file="service/notification_service.cpp" line="129" column="9"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="16839433721258349897" file0="service/notification_service.cpp">
+            <location file="service/notification_service.cpp" line="145" column="60"/>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;ssns&apos; can be declared as reference to const" verbose="Variable &apos;ssns&apos; can be declared as reference to const" cwe="398" hash="2780361530980126706" file0="service/registration_service.cpp">
+            <location file="service/registration_service.cpp" line="79" column="40" info="Variable &apos;ssns&apos; can be declared as reference to const"/>
+            <symbol>ssns</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;recs&apos; can be declared as reference to const" verbose="Variable &apos;recs&apos; can be declared as reference to const" cwe="398" hash="10621900742373294378" file0="service/registration_service.cpp">
+            <location file="service/registration_service.cpp" line="111" column="43" info="Variable &apos;recs&apos; can be declared as reference to const"/>
+            <symbol>recs</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;xs&apos; can be declared as reference to const" verbose="Variable &apos;xs&apos; can be declared as reference to const" cwe="398" hash="240073744378070396" file0="service/registration_service.cpp">
+            <location file="service/registration_service.cpp" line="393" column="38" info="Variable &apos;xs&apos; can be declared as reference to const"/>
+            <symbol>xs</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="9882214948391559333" file0="service/registration_service.cpp">
+            <location file="service/registration_service.cpp" line="60" column="61"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="17080559588625556613" file0="service/registration_service.cpp">
+            <location file="service/registration_service.cpp" line="437" column="9"/>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;xsAll&apos; can be declared as reference to const" verbose="Variable &apos;xsAll&apos; can be declared as reference to const" cwe="398" hash="3204420697804937426" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="86" column="34" info="Variable &apos;xsAll&apos; can be declared as reference to const"/>
+            <symbol>xsAll</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;ssns&apos; can be declared as reference to const" verbose="Variable &apos;ssns&apos; can be declared as reference to const" cwe="398" hash="9095141216542125774" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="267" column="40" info="Variable &apos;ssns&apos; can be declared as reference to const"/>
+            <symbol>ssns</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;grts&apos; can be declared as reference to const" verbose="Variable &apos;grts&apos; can be declared as reference to const" cwe="398" hash="11817380096460057329" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="302" column="38" info="Variable &apos;grts&apos; can be declared as reference to const"/>
+            <symbol>grts</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;grts&apos; can be declared as reference to const" verbose="Variable &apos;grts&apos; can be declared as reference to const" cwe="398" hash="10568656531765761134" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="338" column="38" info="Variable &apos;grts&apos; can be declared as reference to const"/>
+            <symbol>grts</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;usrs&apos; can be declared as reference to const" verbose="Variable &apos;usrs&apos; can be declared as reference to const" cwe="398" hash="3874020828898447799" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="351" column="30" info="Variable &apos;usrs&apos; can be declared as reference to const"/>
+            <symbol>usrs</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="7138059125350153879" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="56" column="26"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="11874724208496689734" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="69" column="26"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="7893197075856621809" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="99" column="23"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="5807508188365430520" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="165" column="75"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="6944147910914756800" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="180" column="73"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="10728260172806320587" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="269" column="65"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="16993488023840436504" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="280" column="59"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="12057077482522388862" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="342" column="56"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="14333282988502163966" file0="service/role_service.cpp">
+            <location file="service/role_service.cpp" line="353" column="32"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;ls&apos; shadows outer variable" verbose="Local variable &apos;ls&apos; shadows outer variable" cwe="398" hash="1177060118724519038" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="261" column="17" info="Shadow local variable"/>
+            <location file="service/session_service.cpp" line="253" column="9" info="Shadowed variable"/>
+            <symbol>ls</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;acts&apos; can be declared as reference to const" verbose="Variable &apos;acts&apos; can be declared as reference to const" cwe="398" hash="4292345775190946905" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="153" column="34" info="Variable &apos;acts&apos; can be declared as reference to const"/>
+            <symbol>acts</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;ssns&apos; can be declared as reference to const" verbose="Variable &apos;ssns&apos; can be declared as reference to const" cwe="398" hash="5946193511875040616" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="456" column="33" info="Variable &apos;ssns&apos; can be declared as reference to const"/>
+            <symbol>ssns</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;cats&apos; can be declared as reference to const" verbose="Variable &apos;cats&apos; can be declared as reference to const" cwe="398" hash="11497629017986150598" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="519" column="41" info="Variable &apos;cats&apos; can be declared as reference to const"/>
+            <symbol>cats</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;ssns&apos; can be declared as reference to const" verbose="Variable &apos;ssns&apos; can be declared as reference to const" cwe="398" hash="7236861757905884185" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="564" column="33" info="Variable &apos;ssns&apos; can be declared as reference to const"/>
+            <symbol>ssns</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;cats&apos; can be declared as reference to const" verbose="Variable &apos;cats&apos; can be declared as reference to const" cwe="398" hash="16275225178188614928" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="577" column="41" info="Variable &apos;cats&apos; can be declared as reference to const"/>
+            <symbol>cats</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ver&apos; can be declared as pointer to const" verbose="Variable &apos;ver&apos; can be declared as pointer to const" cwe="398" hash="10847923378592653439" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="136" column="28" info="Variable &apos;ver&apos; can be declared as pointer to const"/>
+            <symbol>ver</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ssn&apos; can be declared as pointer to const" verbose="Variable &apos;ssn&apos; can be declared as pointer to const" cwe="398" hash="16213731629995759089" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="252" column="9" info="Variable &apos;ssn&apos; can be declared as pointer to const"/>
+            <symbol>ssn</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ls&apos; can be declared as pointer to const" verbose="Variable &apos;ls&apos; can be declared as pointer to const" cwe="398" hash="9967591376882571170" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="253" column="9" info="Variable &apos;ls&apos; can be declared as pointer to const"/>
+            <symbol>ls</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;l&apos; can be declared as pointer to const" verbose="Variable &apos;l&apos; can be declared as pointer to const" cwe="398" hash="2596436586426672775" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="306" column="9" info="Variable &apos;l&apos; can be declared as pointer to const"/>
+            <symbol>l</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;lc&apos; can be declared as pointer to const" verbose="Variable &apos;lc&apos; can be declared as pointer to const" cwe="398" hash="3962147796948769469" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="384" column="9" info="Variable &apos;lc&apos; can be declared as pointer to const"/>
+            <symbol>lc</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ls&apos; can be declared as pointer to const" verbose="Variable &apos;ls&apos; can be declared as pointer to const" cwe="398" hash="5119139862973204033" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="385" column="9" info="Variable &apos;ls&apos; can be declared as pointer to const"/>
+            <symbol>ls</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="4436206994927080138" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="32" column="46"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="5782169133435467002" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="64" column="5"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="8544199943467397841" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="83" column="9"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="2120328310579946217" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="139" column="44"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="7973985323784703617" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="376" column="44"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="2294318876924745257" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="460" column="65"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="2652195540004069777" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="523" column="65"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="3362785543011819979" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="533" column="55"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="2503708013724824292" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="597" column="61"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="3402056466822032283" file0="service/session_service.cpp">
+            <location file="service/session_service.cpp" line="610" column="61"/>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;ssns&apos; can be declared as reference to const" verbose="Variable &apos;ssns&apos; can be declared as reference to const" cwe="398" hash="17131297270559701674" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="55" column="33" info="Variable &apos;ssns&apos; can be declared as reference to const"/>
+            <symbol>ssns</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;cats&apos; can be declared as reference to const" verbose="Variable &apos;cats&apos; can be declared as reference to const" cwe="398" hash="15050142143051483558" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="67" column="41" info="Variable &apos;cats&apos; can be declared as reference to const"/>
+            <symbol>cats</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;tkts&apos; can be declared as reference to const" verbose="Variable &apos;tkts&apos; can be declared as reference to const" cwe="398" hash="8582712419001407911" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="79" column="32" info="Variable &apos;tkts&apos; can be declared as reference to const"/>
+            <symbol>tkts</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;evs&apos; can be declared as reference to const" verbose="Variable &apos;evs&apos; can be declared as reference to const" cwe="398" hash="13794644946110682136" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="103" column="38" info="Variable &apos;evs&apos; can be declared as reference to const"/>
+            <symbol>evs</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;act&apos; can be declared as pointer to const" verbose="Variable &apos;act&apos; can be declared as pointer to const" cwe="398" hash="10195284431741040392" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="131" column="21" info="Variable &apos;act&apos; can be declared as pointer to const"/>
+            <symbol>act</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;act&apos; can be declared as pointer to const" verbose="Variable &apos;act&apos; can be declared as pointer to const" cwe="398" hash="11706972917327685023" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="192" column="21" info="Variable &apos;act&apos; can be declared as pointer to const"/>
+            <symbol>act</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="8442849121678897135" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="47" column="32"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="14603225435650878856" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="58" column="65"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="2574849311085041434" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="71" column="63"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="12037192942311705521" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="82" column="57"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="14143070087805430643" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="105" column="52"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="616720273498434428" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="138" column="5"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="6249054668030540877" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="203" column="5"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::transform algorithm instead of a raw loop." verbose="Consider using std::transform algorithm instead of a raw loop." cwe="398" hash="4973293954954935491" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="229" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="9929346875576347805" file0="service/stats_service.cpp">
+            <location file="service/stats_service.cpp" line="231" column="7"/>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;usrs&apos; can be declared as reference to const" verbose="Variable &apos;usrs&apos; can be declared as reference to const" cwe="398" hash="4520604465766806715" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="206" column="30" info="Variable &apos;usrs&apos; can be declared as reference to const"/>
+            <symbol>usrs</symbol>
+        </error>
+        <error id="constVariableReference" severity="style" msg="Variable &apos;ssns&apos; can be declared as reference to const" verbose="Variable &apos;ssns&apos; can be declared as reference to const" cwe="398" hash="2733840115269239709" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="226" column="33" info="Variable &apos;ssns&apos; can be declared as reference to const"/>
+            <symbol>ssns</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tkt&apos; can be declared as pointer to const" verbose="Variable &apos;tkt&apos; can be declared as pointer to const" cwe="398" hash="8431646136611440743" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="153" column="19" info="Variable &apos;tkt&apos; can be declared as pointer to const"/>
+            <symbol>tkt</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ssn&apos; can be declared as pointer to const" verbose="Variable &apos;ssn&apos; can be declared as pointer to const" cwe="398" hash="5643452978312960664" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="178" column="20" info="Variable &apos;ssn&apos; can be declared as pointer to const"/>
+            <symbol>ssn</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;reg&apos; can be declared as pointer to const" verbose="Variable &apos;reg&apos; can be declared as pointer to const" cwe="398" hash="5816273402482850354" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="220" column="25" info="Variable &apos;reg&apos; can be declared as pointer to const"/>
+            <symbol>reg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tkt&apos; can be declared as pointer to const" verbose="Variable &apos;tkt&apos; can be declared as pointer to const" cwe="398" hash="9849179979120051713" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="236" column="19" info="Variable &apos;tkt&apos; can be declared as pointer to const"/>
+            <symbol>tkt</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="7945555176493789866" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="25" column="7"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="11469189905197178217" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="97" column="31"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="10571881289671641271" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="121" column="57"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="16870024911533029049" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="182" column="66"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="3975408123935869621" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="208" column="37"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::find_if algorithm instead of a raw loop." verbose="Consider using std::find_if algorithm instead of a raw loop." cwe="398" hash="6847155745520679915" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="229" column="66"/>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="10918242429402849173" file0="service/ticket_service.cpp">
+            <location file="service/ticket_service.cpp" line="255" column="11"/>
+        </error>
+        <error id="functionStatic" severity="style" msg="The member function &apos;campus::ui::ConsoleView::PrintBanner&apos; can be static." verbose="The member function &apos;campus::ui::ConsoleView::PrintBanner&apos; can be static." cwe="398" hash="11706412307422480929" file0="ui/console_view.cpp">
+            <location file="ui/console_view.cpp" line="39" column="19"/>
+            <location file="ui/console_view.h" line="26" column="8"/>
+            <symbol>campus::ui::ConsoleView::PrintBanner</symbol>
+        </error>
+        <error id="functionStatic" severity="style" msg="The member function &apos;campus::ui::ConsoleView::ChooseRole&apos; can be static." verbose="The member function &apos;campus::ui::ConsoleView::ChooseRole&apos; can be static." cwe="398" hash="12360936455823266378" file0="ui/console_view.cpp">
+            <location file="ui/console_view.cpp" line="84" column="27"/>
+            <location file="ui/console_view.h" line="29" column="16"/>
+            <symbol>campus::ui::ConsoleView::ChooseRole</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;usr&apos; can be declared as pointer to const" verbose="Variable &apos;usr&apos; can be declared as pointer to const" cwe="398" hash="7342090481174320637" file0="ui/console_view.cpp">
+            <location file="ui/console_view.cpp" line="60" column="17" info="Variable &apos;usr&apos; can be declared as pointer to const"/>
+            <symbol>usr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ver&apos; can be declared as pointer to const" verbose="Variable &apos;ver&apos; can be declared as pointer to const" cwe="398" hash="4070095316929226738" file0="ui/console_view.cpp">
+            <location file="ui/console_view.cpp" line="210" column="30" info="Variable &apos;ver&apos; can be declared as pointer to const"/>
+            <symbol>ver</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;lgl&apos; can be declared as pointer to const" verbose="Variable &apos;lgl&apos; can be declared as pointer to const" cwe="398" hash="16585949080368020807" file0="ui/console_view.cpp">
+            <location file="ui/console_view.cpp" line="234" column="29" info="Variable &apos;lgl&apos; can be declared as pointer to const"/>
+            <symbol>lgl</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ver&apos; can be declared as pointer to const" verbose="Variable &apos;ver&apos; can be declared as pointer to const" cwe="398" hash="12842409424179481779" file0="ui/console_view_organizer.cpp">
+            <location file="ui/console_view_organizer.cpp" line="148" column="28" info="Variable &apos;ver&apos; can be declared as pointer to const"/>
+            <symbol>ver</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;u&apos; can be declared as pointer to const" verbose="Variable &apos;u&apos; can be declared as pointer to const" cwe="398" hash="16716531572254948478" file0="tests/test_main.cpp">
+            <location file="tests/test_main.cpp" line="68" column="11" info="Variable &apos;u&apos; can be declared as pointer to const"/>
+            <symbol>u</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;reg&apos; can be declared as pointer to const" verbose="Variable &apos;reg&apos; can be declared as pointer to const" cwe="398" hash="12196949295296145422" file0="tests/test_main.cpp">
+            <location file="tests/test_main.cpp" line="113" column="9" info="Variable &apos;reg&apos; can be declared as pointer to const"/>
+            <symbol>reg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;reg&apos; can be declared as pointer to const" verbose="Variable &apos;reg&apos; can be declared as pointer to const" cwe="398" hash="15408165719956151403" file0="tests/test_main.cpp">
+            <location file="tests/test_main.cpp" line="136" column="33" info="Variable &apos;reg&apos; can be declared as pointer to const"/>
+            <symbol>reg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;t&apos; can be declared as pointer to const" verbose="Variable &apos;t&apos; can be declared as pointer to const" cwe="398" hash="702926544487248749" file0="tests/test_main.cpp">
+            <location file="tests/test_main.cpp" line="138" column="11" info="Variable &apos;t&apos; can be declared as pointer to const"/>
+            <symbol>t</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;t&apos; can be declared as pointer to const" verbose="Variable &apos;t&apos; can be declared as pointer to const" cwe="398" hash="4097774349416791287" file0="tests/test_main.cpp">
+            <location file="tests/test_main.cpp" line="157" column="9" info="Variable &apos;t&apos; can be declared as pointer to const"/>
+            <symbol>t</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::any_of algorithm instead of a raw loop." verbose="Consider using std::any_of algorithm instead of a raw loop." cwe="398" hash="6951297154734582377" file0="tests/test_main.cpp">
+            <location file="tests/test_main.cpp" line="144" column="61"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;user-&gt;failed_login_count==1&apos; is always false" verbose="Condition &apos;user-&gt;failed_login_count==1&apos; is always false" cwe="570" hash="8530944393676659682" file0="tests/test_uml.cpp">
+            <location file="tests/test_uml.cpp" line="1775" column="37" info="Condition &apos;user-&gt;failed_login_count==1&apos; is always false"/>
+            <location file="tests/test_uml.cpp" line="1771" column="30" info="Assignment &apos;user-&gt;failed_login_count=4&apos;, assigned value is 4"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;user-&gt;failed_login_count==0&apos; is always false" verbose="Condition &apos;user-&gt;failed_login_count==0&apos; is always false" cwe="570" hash="9763990208002759045" file0="tests/test_uml.cpp">
+            <location file="tests/test_uml.cpp" line="1782" column="37" info="Condition &apos;user-&gt;failed_login_count==0&apos; is always false"/>
+            <location file="tests/test_uml.cpp" line="1778" column="30" info="Assignment &apos;user-&gt;failed_login_count=4&apos;, assigned value is 4"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;user-&gt;failed_login_count==0&apos; is always false" verbose="Condition &apos;user-&gt;failed_login_count==0&apos; is always false" cwe="570" hash="1736141124810114385" file0="tests/test_uml.cpp">
+            <location file="tests/test_uml.cpp" line="1790" column="64" info="Condition &apos;user-&gt;failed_login_count==0&apos; is always false"/>
+            <location file="tests/test_uml.cpp" line="1778" column="30" info="Assignment &apos;user-&gt;failed_login_count=4&apos;, assigned value is 4"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;user-&gt;failed_login_count==1&apos; is always false" verbose="Condition &apos;user-&gt;failed_login_count==1&apos; is always false" cwe="570" hash="5775573291887833110" file0="tests/test_uml.cpp">
+            <location file="tests/test_uml.cpp" line="1795" column="37" info="Condition &apos;user-&gt;failed_login_count==1&apos; is always false"/>
+            <location file="tests/test_uml.cpp" line="1778" column="30" info="Assignment &apos;user-&gt;failed_login_count=4&apos;, assigned value is 4"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;t&apos; can be declared as pointer to const" verbose="Variable &apos;t&apos; can be declared as pointer to const" cwe="398" hash="976072694906281502" file0="tests/test_uml.cpp">
+            <location file="tests/test_uml.cpp" line="602" column="9" info="Variable &apos;t&apos; can be declared as pointer to const"/>
+            <symbol>t</symbol>
+        </error>
+        <error id="useStlAlgorithm" severity="style" msg="Consider using std::count_if algorithm instead of a raw loop." verbose="Consider using std::count_if algorithm instead of a raw loop." cwe="398" hash="6807898227642133667" file0="tests/test_uml.cpp">
+            <location file="tests/test_uml.cpp" line="666" column="53"/>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;ParseId&apos; is never used." verbose="The function &apos;ParseId&apos; is never used." cwe="561" hash="1778338557212557205">
+            <location file="infra/csv_util.cpp" line="86" column="6"/>
+            <symbol>ParseId</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;ParseIntValue&apos; is never used." verbose="The function &apos;ParseIntValue&apos; is never used." cwe="561" hash="16639036118048372348">
+            <location file="infra/csv_util.cpp" line="100" column="6"/>
+            <symbol>ParseIntValue</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;AllActivities&apos; is never used." verbose="The function &apos;AllActivities&apos; is never used." cwe="561" hash="11886586880553931536">
+            <location file="service/activity_service.cpp" line="789" column="48"/>
+            <symbol>AllActivities</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;CanAccess&apos; is never used." verbose="The function &apos;CanAccess&apos; is never used." cwe="561" hash="13194189555446185903">
+            <location file="service/role_service.cpp" line="106" column="19"/>
+            <symbol>CanAccess</symbol>
+        </error>
+        <error id="unmatchedSuppression" severity="information" msg="Unmatched suppression: missingInclude" verbose="Unmatched suppression: missingInclude"/>
+        <error id="checkersReport" severity="information" msg="Active checkers: 187/189 (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: 187/189 (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

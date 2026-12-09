@@ -1,0 +1,20 @@
+{
+  "1": {
+    "CWE": "CWE-561",
+    "name": "unusedFunction",
+    "File": "infra/csv_util.cpp",
+    "Line": 86,
+    "At": "bool ParseId(const std::string& txt, domain::Id* val) {",
+    "Evidence": "cppcheck_report.xml: unusedFunction; no project call sites",
+    "Review": "ParseId is defined but has no project call site; dead code, low impact."
+  },
+  "2": {
+    "CWE": "CWE-561",
+    "name": "unusedFunction",
+    "File": "service/activity_service.cpp",
+    "Line": 789,
+    "At": "std::vector<domain::Activity> ActivityService::AllActivities(",
+    "Evidence": "cppcheck_report.xml: unusedFunction; no project call sites",
+    "Review": "AllActivities is defined but has no project call site; dead code, low impact."
+  }
+}
