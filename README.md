@@ -4,4 +4,4 @@
 - `lab3.zip`：实验三提交归档。
 - `lab4/`：实验四报告、修复版源码、分析记录和测试材料。
 
-实验四源码位于 `lab4/project/`。仓库根目录的 `.github/workflows/lab4-ci.yml` 在相关源码或工作流变动时直接构建并运行 CTest。实验四新工作流的成功截图将在运行后补入报告。
+实验四源码位于 `lab4/project/`。仓库根目录的 `.github/workflows/lab4-ci.yml` 在相关源码或工作流变动时直接构建并运行 CTest；提交 `ab7c0ef` 的运行成功通过 38 项测试。
