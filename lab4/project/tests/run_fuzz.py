@@ -1,7 +1,10 @@
-"""Small mutation fuzzer for csv_fuzz_target.exe; Python 3.8+.
+"""Small mutation fuzzer for the repaired csv_fuzz_target.exe; Python 3.8+.
 
 Usage: python tests/run_fuzz.py BUILD_DIR [--iterations 300]
        python tests/run_fuzz.py BUILD_DIR --replay tests/fuzz_crashes/id_null.bin
+
+Replay succeeds only when the known pre-fix crash input exits safely.
+The pre-fix crash-reproduction script is preserved in lab4/test/修复前测试副本.zip.
 """
 
 import argparse
@@ -30,12 +33,12 @@ def main() -> None:
     if args.replay:
         data = args.replay.read_bytes()
         code = execute(target, data)
-        reproduced = code not in (0, 124)
+        safe_exit = code == 0
         print(
             f"replay={args.replay} bytes={data!r} exit_code={code} "
-            f"reproduced={reproduced}"
+            f"safe_exit={safe_exit}"
         )
-        if not reproduced:
+        if not safe_exit:
             raise SystemExit(1)
         return
 
