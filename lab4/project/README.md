@@ -1,4 +1,4 @@
-# 实验三：软件实现与构建
+# 实验四：软件分析、测试与修复——项目源码与测试
 
 张祎宁 · 241220135 · 校园活动票务与报名系统
 
@@ -62,7 +62,7 @@ ctest --test-dir build --output-on-failure
 if ($LASTEXITCODE -ne 0) { throw '测试失败' }
 ```
 
-当前应列出并执行 36 项测试，即 `campus_tests` 和 `uml_1`～`uml_35`。最近一次测试日志位于 `build/Testing/Temporary/LastTest.log`，失败项记录位于同目录的 `LastTestsFailed.log`。
+当前应列出并执行 38 项测试，即 `ticket_code_unit_tests`、`ticket_flow_integration_tests`、`campus_tests` 和 `uml_1`～`uml_35`。最近一次测试日志位于 `build/Testing/Temporary/LastTest.log`，失败项记录位于同目录的 `LastTestsFailed.log`。
 
 ### 4. 风格检查
 
@@ -192,7 +192,7 @@ student1-session-demo-001
 
 ## 测试、代码规模和风格
 
-截至2026年11月26日，MSVC Release 构建成功，CTest 36项全部通过。测试包括1个基础测试程序和35组 UML 对照回归用例；测试项数量不等于断言数量。
+截至2026年11月26日，MSVC Release 构建成功，CTest 38项全部通过。测试包括票据码单元测试、票务流程集成测试、1个基础测试程序和35组 UML 对照回归用例；测试项数量不等于断言数量。
 
 本项目仅统计 `app/`、`domain/`、`infra/`、`service/`、`ui/` 和 `main.cpp`：共46个 `.cpp/.h` 文件、7980行、去空行7208行。统计排除测试、构建产物和数据文件，包含预处理指令及少量必要注释，不是严格的有效语句计数；未使用 GUI 设计工具生成代码。
 
@@ -206,7 +206,7 @@ student1-session-demo-001
 - CSV 字段往返、公式前缀防护、损坏关联数据拒绝及保存恢复；
 - 停用组织者自动取消活动、跨活动失败整体回滚和开场前30分钟冻结。
 
-现有测试没有采集行覆盖率或分支覆盖率，也没有完成真实多用户性能测试，因此“36项通过”不能解释为所有可能输入和线程交错都已穷尽。
+现有测试没有采集行覆盖率或分支覆盖率，也没有完成真实多用户性能测试，因此“38项通过”不能解释为所有可能输入和线程交错都已穷尽。
 
 ## 实现取舍与边界
 

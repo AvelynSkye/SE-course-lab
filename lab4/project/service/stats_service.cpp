@@ -88,9 +88,8 @@ std::string TicketText(infra::DataStore* db, domain::Id registration_id) {
 
 std::string SpreadsheetCell(const std::string& value) {
   std::size_t pos = 0;
-  while (pos < value.size() &&
-         (value[pos] == ' ' || value[pos] == '\t' || value[pos] == '\r' ||
-          value[pos] == '\n'))
+  while (pos < value.size() && (value[pos] == ' ' || value[pos] == '\t' ||
+                                value[pos] == '\r' || value[pos] == '\n'))
     ++pos;
   if (pos < value.size() && (value[pos] == '=' || value[pos] == '+' ||
                              value[pos] == '-' || value[pos] == '@'))
@@ -186,6 +185,9 @@ ServiceResult StatsService::ExportRoster(domain::Id user_id,
                                          domain::Id activity_id,
                                          const std::string& pth,
                                          std::string* sum) {
+  if (sum == nullptr) {
+    return aud_->Fail(user_id, "导出名单", "输出摘要指针不能为空");
+  }
   std::lock_guard<std::recursive_mutex> lk(db_->Mutex());
   domain::Activity* act = FindActivity(db_, activity_id);
   if (act == nullptr) {

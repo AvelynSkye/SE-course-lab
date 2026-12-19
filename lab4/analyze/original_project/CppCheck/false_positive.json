@@ -7,5 +7,14 @@
     "At": "if (moved && !std::filesystem::exists(p, ec))",
     "Evidence": "cppcheck_report.xml: moved is always false",
     "Review": "moved can become true after rename(p, bak); an exception from rename(tmp, p) reaches catch with moved true."
+  },
+  "2": {
+    "CWE": "CWE-561",
+    "name": "unusedFunction",
+    "File": "infra/csv_util.cpp",
+    "Line": 86,
+    "At": "bool ParseId(const std::string& txt, domain::Id* val) {",
+    "Evidence": "cppcheck_report.xml: unusedFunction; tests/csv_fuzz_target.cpp calls ParseId",
+    "Review": "ParseId is called by the repository fuzz target at tests/csv_fuzz_target.cpp:13 and :15; the unusedFunction result is a whole-repository analysis false positive."
   }
 }

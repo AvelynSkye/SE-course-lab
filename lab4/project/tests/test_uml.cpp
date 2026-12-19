@@ -1206,8 +1206,7 @@ void CsvRoundTrip() {
   Id parsed_id = 0;
   int parsed_int = 0;
   Need(infra::ParseId("1", &parsed_id) && parsed_id == 1 &&
-           !infra::ParseId("1x", &parsed_id) &&
-           !infra::ParseId("1", nullptr),
+           !infra::ParseId("1x", &parsed_id) && !infra::ParseId("1", nullptr),
        "ID parser rejects trailing text and null output");
   Need(infra::ParseIntValue("-7", &parsed_int) && parsed_int == -7 &&
            !infra::ParseIntValue("-7x", &parsed_int) &&
@@ -1223,6 +1222,9 @@ void CsvRoundTrip() {
   const auto registration_id = f.Reg(f.u1, x);
   const auto code = f.tkt.FindByRegistration(registration_id)->code;
   Tmp tmp;
+  const auto null_summary = f.stat.ExportRoster(
+      f.org, x.activity_id, (tmp.dir / "null-summary.csv").string(), nullptr);
+  Need(!null_summary.ok, "export rejects null summary");
   Need(f.db.Save(tmp.dir.string()), "save special fields");
   Fx restored;
   Need(restored.db.Load(tmp.dir.string()), "load special fields");
